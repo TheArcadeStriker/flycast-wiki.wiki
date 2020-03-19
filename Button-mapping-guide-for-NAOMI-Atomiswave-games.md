@@ -26,3 +26,11 @@ Note that if you present issues with the steering being stuck to the right, that
 | Button 1      | Secondary Weapon   | A  |
 | Button 4      | Strafe Left  | Y  |
 | Button 2      | Strafe Right  | B  |
+
+## Monkey Ball
+This one is here for completion, as you only use the Analog Stick (and the only button used is the Start button, which you need to use to begin in first place)
+
+| Button/Axis   | Mapping       | DC name equivalent  |
+| ------------- |:-------------:|---------------------|
+| Stick X/Y | Joystick   | Stick X/Y   |
+| Start  | Start | Start  |
