@@ -18,12 +18,13 @@ This applies to:
 | Button 6      | Strong Kick   | Right DPad Down  |
 
 
-## Light-gun games
+## Racing games
 Tested with the following games:
-*Crazy Taxi
-*Maximum Speed
+* Crazy Taxi
+* Faster Than Speed
+* Maximum Speed
 
-Note that Atomiswave games (Maximum Speed) need initial calibration through Test Menu for steering to work properly. In the case of Crazy Taxi, Gear Up/Down is for Acceleration and Reverse Gear, respectively.
+Note that Atomiswave games (e.g. Maximum Speed) need initial calibration through Test Menu for steering to work properly. To do so: in the Service mode, select Test Mode and choose I/O Test (follow the instructions as shown). In the case of Crazy Taxi, Gear Up/Down is for Acceleration and Reverse Gear, respectively.
 
 | Button/Axis   | Mapping       | DC name equivalent  |
 | ------------- |:-------------:|---------------------|
@@ -36,9 +37,11 @@ Note that Atomiswave games (Maximum Speed) need initial calibration through Test
 
 ## Light-gun games
 Tested on House of The Dead 2 so far. You can play as the mouse acting as an light-gun by setting Port A or B to "Light-Gun" and having the mouse set to either. Left Click fires, while Right Click reloads.
+Some games like 'Maze of the Kings' might need initial calibration of the lightgun when running it for the first time.
 
 ## Alien Front
 Note that if you present issues with the steering being stuck to the right, that's because you need to go to Test Mode > Game Test Mode > Input Calibration and calibrate the axis. After that, it should work fine.
+(NOTE for RA users: DIV matching must be disabled for the game to run properly.)
 
 | Button/Axis        | Mapping       | DC name equivalent  |
 | ------------- |:-------------:|---------------------|
@@ -52,8 +55,10 @@ Note that if you present issues with the steering being stuck to the right, that
 
 ## Guilty Gear
 This applies to:
-* Guilty Gear X and X Ver 1.5
-* Guilty Gear XX and all variations
+* Guilty Gear X
+* Guilty Gear X Ver 1.5
+* Guilty Gear XX and all variations.
+
 Note that the control mappings for these games actually can be changed internally through the test mode to use an different button arrangement.
 
 | Button        | Mapping       | DC name equivalent  |
@@ -64,7 +69,7 @@ Note that the control mappings for these games actually can be changed internall
 | Button 3      | Heavy Slash | X  |
 
 ## Monkey Ball
-This one is here for completion, as you only use the Analog Stick (and the only button used is the Start button, which you need to use to begin in first place)
+This one is here for completion, as you only use the Analog Stick (and the only button used is the Start button, which you need to use to begin in first place).
 
 | Button/Axis   | Mapping       | DC name equivalent  |
 | ------------- |:-------------:|---------------------|
@@ -73,8 +78,8 @@ This one is here for completion, as you only use the Analog Stick (and the only 
 
 ## Akatsuki Blitzkampf/Melty Blood
 This applies to:
-* Akatsuki Blitzkampf (Doesn't use Button 4 and 5)
-* Melty Blood Act Cadenza
+* Akatsuki Blitzkampf (this game doesn't use Buttons 4 and 5)
+* Melty Blood Act Cadenza (Ver. A/B1/B2)
 * Melty Blood Actress Again
 
 | Button        | Mapping       | DC name equivalent  |
