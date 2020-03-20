@@ -1,6 +1,6 @@
 This page will have most if not all the information you need to getting started with using flycast.
 
-# Requisites
+# Requisites and important files
 Flycast has builds avaliable for Ubuntu, Mac OSX, Android and Windows x64. So about hardware/software requeriments, you'd need any of these operating systems (sorry 32-bit Windows users), and an GPU that supports OpenGL 3.1 (this needs verification). You will also need the Dreamcast and NAOMI/Atomiswave BIOS for their respective games, and the games themselves. Homebrew is also compatible.
 
 ### Dreamcast main files
@@ -16,10 +16,13 @@ Flycast needs the Dreamcast BIOS file to be present, named "dc_boot.bin" and loc
 For the dc_boot.bin file, any bios file from any region is compatible; but it also works with an devkit BIOS (which has an alternate boot sequence) and with the Custom 1.031.00 bios (jc-bootROM-retail-v1.031.bin or jc-bootROM-devkit-v1.031.bin); the only requirement being that the bios file is named "dc_boot.bin".
 
 ### NAOMI/Atomiswave BIOS files
-To run SEGA NAOMI and Sammy Atomiswave games, you also need the corresponding BIOS files, also being placed inside the aforementioned data folder. Note that these _should_ be from the latest MAME romset in order to work; each filename will be linked to an picture/table containing all the files that the corresponding .zip/bios should contain in order to work correctly.
+To run SEGA NAOMI and Sammy Atomiswave games, you also need the corresponding BIOS files, also being placed inside the aforementioned data folder. Note that these _should_ be from the latest MAME romset in order to work; refer to [this document](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/BiosIndex.txt) to check the required files for each BIOS archive.
 
 | File       | Function       |
 | ------------- |---------------|
 | naomi.zip | For almost all NAOMI games   |
 | hod2bios.zip | For The House of the Dead 2   |
 | awbios.zip | For all Atomiswave games   |
+
+# Main Interface
+
