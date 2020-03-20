@@ -8,3 +8,5 @@ Flycast has support for the following things:
 * Frame Skipping
 * Dump textures and load custom textures
 * Support for HLE BIOS (note that it's much more recommended to use an BIOS anyways)
+* Automatically configured to be able to connect to [Dreamcast Live fan servers](https://www.dreamcastlive.net/games) for the games supported
+* High compatibility and high performance
