@@ -3,9 +3,8 @@ This contains info related about what are the control mappings for each NAOMI/At
 
 Also, all of these games should use D-Pad for movement, unless stated otherwise (for example, the analog axises being mentioned for steering/moving on the table; or another input method being used).
 
-## 4-button and 6-button fighting games
+## 6-button fighting games
 This applies to:
-* Capcom VS SNK (Doesn't use Button 4, 5 and 6)
 * Capcom VS SNK 2
 * Street Fighter Zero 3 Upper
 
@@ -17,6 +16,23 @@ This applies to:
 | Button 4      | Light Kick    | Y  |
 | Button 5      | Medium Kick   | Right DPad Up  |
 | Button 6      | Strong Kick   | Right DPad Down  |
+
+
+## Light-gun games
+Tested with the following games:
+*Crazy Taxi
+*Maximum Speed
+
+Note that Atomiswave games (Maximum Speed) need initial calibration through Test Menu for steering to work properly. In the case of Crazy Taxi, Gear Up/Down is for Acceleration and Reverse Gear, respectively.
+
+| Button/Axis   | Mapping       | DC name equivalent  |
+| ------------- |:-------------:|---------------------|
+| Stick X | Steering   | Stick X   |
+| Right Trigger | Accelerate   | Right Trigger   |
+| Left Trigger  | Reverse | Left Trigger  |
+| Up | Gear Up   | D-Pad Up   |
+| Down  | Gear Down | D-Pad Down |
+
 
 ## Light-gun games
 Tested on House of The Dead 2 so far. You can play as the mouse acting as an light-gun by setting Port A or B to "Light-Gun" and having the mouse set to either. Left Click fires, while Right Click reloads.
