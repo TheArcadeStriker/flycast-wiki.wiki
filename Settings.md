@@ -19,4 +19,7 @@ This page will guide you through all the settings avaliable in Flycast, explaini
 Can be set to 'Per Triangle' or 'Per Strip'. While 'Per Strip' can be faster, 'Per Triangle' is more accurate, having less issues with texture order/overlays on certain games.
 
 ### Rendering
+* Synchronous Rendering: This makes the CPU wait for the GPU to finish processing the previous frame, thus reducing frameskipping to minimum. It is recommended to leave this option checked.
+* Clipping: Recommended to leave this option on to avoid graphical glitches.
 * Widescreen: Enables rendering geometry outside of the 4:3 borders. Results vary depending of the game, causing minor side effects in some, noticeable graphical glitches in others, and outright not working in certain others.
+* Use Vulkan Renderer: This enables the Vulkan backend if supported by your GPU. This is currently an experimental feature, so expect some bugs.
