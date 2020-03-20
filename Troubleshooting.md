@@ -16,11 +16,11 @@ Most of the games have different button configurations, and the standard Dreamca
 
 ### General mappings (shared with other games)
 * [6-button fighters](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Button-mapping-guide-for-NAOMI-&-Atomiswave-games) 
-* * Capcom VS SNK 2 - Millionaire Fighting 2001
+* * Capcom VS SNK 2 - Millionaire Fighting 2001 (cvs2)
 * * Street Fighter Zero 3 Upper (sfz3ugd)
 * [Racing games](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Button-mapping-guide-for-NAOMI-&-Atomiswave-games#racing-games)
 * * Crazy Taxi (crzytaxi)
-* * Faster than Speed
+* * Faster than Speed (ftspeed)
 * * Maximum Speed (maxspeed)
 * [Light-Gun games](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Button-mapping-guide-for-NAOMI-&-Atomiswave-games#light-gun-games)
 * [Keyboard games](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Button-mapping-guide-for-NAOMI-&-Atomiswave-games#keyboard-games)
@@ -28,6 +28,7 @@ Most of the games have different button configurations, and the standard Dreamca
 ### Specific mappings (exclusive to certain games/game series)
 * [Alien Front (alienfnt)](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Button-mapping-guide-for-NAOMI-&-Atomiswave-games#alien-front)
 * [Gun Survivor 2 (gunsur2)](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Button-mapping-guide-for-NAOMI-&-Atomiswave-games#gun-survivor-2)
+* Wave Runner GP (wrungp) — TO-DO: figure out the appropriate mappings for this game
 
 ## Error Codes (Naomi)
 There's an complete list of error codes for NAOMI avaliable [here](https://wiki.arcadeotaku.com/w/Sega_NAOMI_Error_Codes), and here are some few ones that may appear, which can be solved easily.
