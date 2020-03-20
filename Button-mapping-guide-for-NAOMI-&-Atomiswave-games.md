@@ -81,6 +81,17 @@ Note that the control mappings for these games actually can be changed internall
 | Button 3      | Heavy Slash | X  |
 | Button 5      | Dust | Right DPad Up  
 
+## Gun Survivor 2
+The game uses 3 axises instead of 2: Moving forward/backwards, strafing left/right, and turning left/right.
+
+| Button        | Mapping       | DC name equivalent  |
+| ------------- |:-------------:|---------------------|
+| Left Stick X | Yaw (Turning)   | Left Stick X   |
+| Left Stick Y | Pitch (Moving)   | Left Stick Y   |
+| Right Stick X | Roll (Starfing)   | Right Stick X   |
+| Button 1      | Gun Button (Orange)  | A  |
+| Button 2      | Gun Trigger (Fire)  | B  |
+
 ## Monkey Ball
 This one is here for completion, as you only use the Analog Stick (and the only button used is the Start button, which you need to use to begin in first place).
 
@@ -89,7 +100,7 @@ This one is here for completion, as you only use the Analog Stick (and the only 
 | Stick X/Y | Joystick   | Stick X/Y   |
 | Start  | Start | Start  |
 
-## Akatsuki Blitzkampf/Melty Blood
+## Melty Blood/Akatsuki Blitzkampf
 This applies to:
 * Akatsuki Blitzkampf (this game doesn't use Buttons 4 and 5)
 * Melty Blood Act Cadenza (Ver. A/B1/B2)
