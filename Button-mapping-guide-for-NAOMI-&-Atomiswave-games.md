@@ -42,6 +42,14 @@ Tested on House of The Dead 2 so far. You can play as the mouse acting as an lig
 
 Some games like 'Maze of the Kings' might need initial calibration of the lightgun when running it for the first time.
 
+## Keyboard games
+The following games require a keyboard to play:
+* Lupin the 3rd: The Typing
+* La Keyboard
+* The Typing of the Dead
+
+In the options, 'Keyboard' must be assigned to Port A (you might want to assign Port B as well for a 2-player match). For Android users, an external Bluetooth or OTG keyboard is required.
+
 ## Alien Front
 Note that if you present issues with the steering being stuck to the right, that's because you need to go to Test Mode > Game Test Mode > Input Calibration and calibrate the axis. After that, it should work fine.
 
