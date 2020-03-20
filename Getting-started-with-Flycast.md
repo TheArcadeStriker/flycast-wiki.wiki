@@ -25,4 +25,12 @@ To run SEGA NAOMI and Sammy Atomiswave games, you also need the corresponding BI
 | awbios.zip | For all Atomiswave games   |
 
 # Main Interface
+After you have added the mandatory BIOS file for Dreamcast (and NAOMI/Atomiswave if going to use that), you can open the emulator, and you should be greeted by this screen:
 
+![](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/screenshots/screenshot-FirstTime.png)
+
+Here is where all your games will be displayed on a list after you point it to your content folder. If you want, you can test if your Dreamcast BIOS was added properly by loading the "Dreamcast BIOS", which boots to...the Dreamcast BIOS, where you can manage your console settings and VMUs, among other things.
+
+Clicking the 'Settings' button should get you in another screen; but the first important option here is "Content Location", where it will have an 'Add' button. Clicking it will prompt you to select a folder where all your games are located; it will use its own UI instead of opening a dialog, so if you wonder how to go back an folder, just click the ".." among other folders. Once you have got to the folder you want to use (you should be inside it), click "Select Current Directory" and voilá! Your games should appear in the list. 
+
+You can also add as many folders as you want; this is useful to keep an order between Dreamcast and Arcade games, though all recognized file formats found will be shown in the same list (this means that it won't be categorized by folders), and adding folders is recursive (which means that it will search inside folders of the selected folders).
