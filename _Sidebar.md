@@ -1,10 +1,10 @@
-  * [Home](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
-  * [Frequently Asked Questions (F.A.Q.)](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
-  * [Getting Started](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
-  * [Usage](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
-    * [Tutorial mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
-    * [Init mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
-    * [Command line modifiers](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
+  * [Home](https://github.com/TheArcadeStriker/flycast-wiki/wiki)
+  * [Frequently Asked Questions (F.A.Q.)](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Frequently-Asked-Questions-(F.A.Q.))
+  * [Getting Started](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Getting-started-with-Flycast)
+  * [Features and Important Info](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
+    * [Settings](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
+    * [Verifying Arcade ROMs](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
+    * [Arcade Button Mapping](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Button-mapping-guide-for-NAOMI-&-Atomiswave-games)
   * [Roadmap](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
 
 
