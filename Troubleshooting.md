@@ -23,7 +23,7 @@ Most of the games have different button configurations, and the standard Dreamca
 * * Faster than Speed
 * * Maximum Speed (maxspeed)
 * [Light-Gun games](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Button-mapping-guide-for-NAOMI-&-Atomiswave-games#light-gun-games)
-* [Keyboard games] (https://github.com/TheArcadeStriker/flycast-wiki/wiki/Button-mapping-guide-for-NAOMI-&-Atomiswave-games#keyboard-games)
+* [Keyboard games](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Button-mapping-guide-for-NAOMI-&-Atomiswave-games#keyboard-games)
 
 ### Specific mappings (exclusive to certain games/game series)
 * [Alien Front (alienfnt)](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Button-mapping-guide-for-NAOMI-&-Atomiswave-games#alien-front)
