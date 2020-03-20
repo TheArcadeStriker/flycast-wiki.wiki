@@ -67,8 +67,8 @@ Note that if you present issues with the steering being stuck to the right, that
 
 ## Guilty Gear
 This applies to:
-* Guilty Gear X
-* Guilty Gear X Ver 1.5
+* Guilty Gear X (this game doesn't use Button 5)
+* Guilty Gear X Ver 1.5 (this game doesn't use Button 5)
 * Guilty Gear XX and all variations.
 
 Note that the control mappings for these games actually can be changed internally through the test mode to use an different button arrangement.
@@ -79,6 +79,7 @@ Note that the control mappings for these games actually can be changed internall
 | Button 1      | Kick  | A  |
 | Button 2      | Slash  | B  |
 | Button 3      | Heavy Slash | X  |
+| Button 5      | Dust | Right DPad Up  
 
 ## Monkey Ball
 This one is here for completion, as you only use the Analog Stick (and the only button used is the Start button, which you need to use to begin in first place).
