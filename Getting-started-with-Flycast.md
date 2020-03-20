@@ -1,7 +1,7 @@
 This page will have most if not all the information you need to getting started with using flycast.
 
 # Requisites and important files
-Flycast has builds avaliable for Ubuntu, Mac OSX, Android and Windows x64. So about hardware/software requeriments, you'd need any of these operating systems (sorry 32-bit Windows users), and an GPU that supports OpenGL 3.1 (this needs verification). You will also need the Dreamcast and NAOMI/Atomiswave BIOS for their respective games, and the games themselves. Homebrew is also compatible.
+Flycast has builds avaliable for Ubuntu, Mac OSX, Android and Windows x64, all of which can be downloaded [right here](https://github.com/flyinghead/flycast) (because of course you need to download the emulator in first place, and extract it on its folder). So about hardware/software requeriments, you'd need any of these operating systems (sorry 32-bit Windows users), and an GPU that supports OpenGL 3.1 (this needs verification). You will also need the Dreamcast and NAOMI/Atomiswave BIOS for their respective games, and the games themselves. Homebrew is also compatible.
 
 ### Dreamcast main files
 Flycast needs the Dreamcast BIOS file to be present, named "dc_boot.bin" and located inside a folder named "data" inside Flycast's folder. The following is an table of Dreamcast files, all of which (excepting dc_boot.bin) are generated and used by the emulator (so, for example, it is recommended that you only have an dc_boot.bin file inside if you are starting, unless you are importing your stuff from another setup):
@@ -34,3 +34,8 @@ Here is where all your games will be displayed on a list after you point it to y
 Clicking the 'Settings' button should get you in another screen; but the first important option here is "Content Location", where it will have an 'Add' button. Clicking it will prompt you to select a folder where all your games are located; it will use its own UI instead of opening a dialog, so if you wonder how to go back an folder, just click the ".." among other folders. Once you have got to the folder you want to use (you should be inside it), click "Select Current Directory" and voilá! Your games should appear in the list. 
 
 You can also add as many folders as you want; this is useful to keep an order between Dreamcast and Arcade games, though all recognized file formats found will be shown in the same list (this means that it won't be categorized by folders), and adding folders is recursive (which means that it will search inside folders of the selected folders).
+
+# Now what's next?
+At this point, the only thing remaining is to tweak/configure the emulator to your liking, configure the controls to your taste, and then enjoy your games! An rundown about the settings, about what does each one do and how to configure controls, will be added on a separate page dedicated to the Settings sub-menu.
+
+I hope that you enjoy!
