@@ -23,3 +23,4 @@ Can be set to 'Per Triangle' or 'Per Strip'. While 'Per Strip' can be faster, 'P
 * Clipping: Recommended to leave this option on to avoid graphical glitches.
 * Widescreen: Enables rendering geometry outside of the 4:3 borders. Results vary depending of the game, causing minor side effects in some, noticeable graphical glitches in others, and outright not working in certain others.
 * Use Vulkan Renderer: This enables the Vulkan backend if supported by your GPU. This is currently an experimental feature, so expect some bugs.
+* Scaling: This option adjusts the rendered resolution. Default value is 1.0 which is your screen's native resolution. If the game is running slow, try lowering this value (for example: on 1080p PCs/devices, use a value of 0.45 for 480p, which was the resolution rendered by real Dreamcast hardware).
