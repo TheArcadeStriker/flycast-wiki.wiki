@@ -10,4 +10,4 @@ ERROR 01: This means the game's ZIP might be faulty or lacking of a CHD file in 
 
 ERROR 02: This means the game wasn't designed for regions outside Japan. To fix this, just change the region to 'Japan' in the options.
 
-ERROR 51: This means the game needs to be decrypted in order for it to run. Currently, Flycast cannot load encrypted Naomi games, so there is nothing to do in this case.
+CAUTION 51: This means the game needs to be decrypted in order for it to run. Currently, Flycast cannot load encrypted Naomi games, so there is nothing to do in this case.
