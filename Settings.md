@@ -7,7 +7,7 @@ This page will guide you through all the settings avaliable in Flycast, explaini
 * Language: Sets the language to be used on the Dreamcast BIOS.
 * Broadcast: Sets the video broadcast setting for non-VGA modes. Visually, it doesn't cause any effects.
 * Region: Set console region to Japan, USA, Europe or Other. If playing an NAOMI/AW game, the Other setting can default to Korea or something else.
-* Cable: The video connection type to be emulated, either VGA, RGB Component, or TV Composite. Visually, it doesn't cause any effects.
+* Cable: The video connection type to be emulated, either VGA, RGB Component, or TV Composite. Visually, it doesn't cause any effects. It is recommended, though, to use TV Composite for compatibility reasons.
 * Content Location: Shows the folders added to be checked looking for ROMs. Can also add more with the 'Add' button.
 * Home Directory: Folder where flycast saves the VMU files, and where it searches for the data folder with the BIOS files. By default, its set to the flycast emulator folder.
 * Hide Legacy Naomi Roms: Hides .bin, .dat and .lst files from the game list. This refers to certain NAOMI games that are in .dat/.bin (decrypted) + .lst format, which used to be necessary for NullDC NAOMI. While Flycast also supports these, it is considered to be superseded by support for standard MAME ROMs.
