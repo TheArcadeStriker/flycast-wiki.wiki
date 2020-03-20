@@ -5,6 +5,24 @@ If something goes wrong when trying to run an game, you should follow these basi
 3. Set Cable option to TV Composite
 4. Use an real BIOS
 
+## Input/Controller Troubleshooting
+### The controls for most NAOMI/Atomiswave games are messed up!
+Most of the games have different button configurations, and the standard Dreamcast mapping often mismatch (are awkward to use or have missing controls) with certain games. This can be solved by using the "Arcade Button names" option in the Controller Mapping screen, and then refer to the specified pages for the corresponding games:
+
+### General mappings (shared with other games)
+* [6-button fighters](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Button-mapping-guide-for-NAOMI-&-Atomiswave-games) 
+* * Capcom VS SNK 2 - Millionaire Fighting 2001
+* * Street Fighter Zero 3 Upper (sfz3ugd)
+* [Racing games](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Button-mapping-guide-for-NAOMI-&-Atomiswave-games#racing-games)
+* * Crazy Taxi (crzytaxi)
+* * Faster than Speed
+* * Maximum Speed (maxspeed)
+* [Light-Gun games](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Button-mapping-guide-for-NAOMI-&-Atomiswave-games#light-gun-games)
+
+### Specific mappings (exclusive to certain games/game series)
+* [Alien Front (alienfnt)](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Button-mapping-guide-for-NAOMI-&-Atomiswave-games#alien-front)
+* [Gun Survivor 2 (gunsur2)](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Button-mapping-guide-for-NAOMI-&-Atomiswave-games#gun-survivor-2)
+
 ## Error Codes (Naomi)
 There's an complete list of error codes for NAOMI avaliable [here](https://wiki.arcadeotaku.com/w/Sega_NAOMI_Error_Codes), and here are some few ones that may appear, which can be solved easily.
 
