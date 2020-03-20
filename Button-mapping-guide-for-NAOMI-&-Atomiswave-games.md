@@ -50,6 +50,19 @@ Note that if you present issues with the steering being stuck to the right, that
 | Button 4      | Strafe Left  | Y  |
 | Button 2      | Strafe Right  | B  |
 
+## Guilty Gear
+This applies to:
+* Guilty Gear X and X Ver 1.5
+* Guilty Gear XX and all variations
+Note that the control mappings for these games actually can be changed internally through the test mode to use an different button arrangement.
+
+| Button        | Mapping       | DC name equivalent  |
+| ------------- |:-------------:|---------------------|
+| Button 4      | Punch    | Y  |
+| Button 1      | Kick  | A  |
+| Button 2      | Slash  | B  |
+| Button 3      | Heavy Slash | X  |
+
 ## Monkey Ball
 This one is here for completion, as you only use the Analog Stick (and the only button used is the Start button, which you need to use to begin in first place)
 
@@ -71,3 +84,4 @@ This applies to:
 | Button 3      | Button C (Strong Attack)  | X  |
 | Button 4      | Button D (Shield/Parry)    | Y  |
 | Button 5      | Button E (A+B+C/Macro)  | Right DPad Up  
+
