@@ -3,8 +3,9 @@ This contains info related about what are the control mappings for each NAOMI/At
 
 Also, all of these games should use D-Pad for movement, unless stated otherwise (for example, the analog axises being mentioned for steering/moving on the table; or another input method being used).
 
-## 6-button fighting games
+## 4-button and 6-button fighting games
 This applies to:
+* Capcom VS SNK (Doesn't use Button 4, 5 and 6)
 * Capcom VS SNK 2
 * Street Fighter Zero 3 Upper
 
@@ -41,8 +42,9 @@ This one is here for completion, as you only use the Analog Stick (and the only 
 | Stick X/Y | Joystick   | Stick X/Y   |
 | Start  | Start | Start  |
 
-## Melty Blood
+## Akatsuki Blitzkampf/Melty Blood
 This applies to:
+* Akatsuki Blitzkampf (Doesn't use Button 4 and 5)
 * Melty Blood Act Cadenza
 * Melty Blood Actress Again
 
