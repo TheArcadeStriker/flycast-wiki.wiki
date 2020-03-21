@@ -114,3 +114,15 @@ This applies to:
 | Button 4      | Button D (Shield/Parry)    | Y  |
 | Button 5      | Button E (A+B+C/Macro)  | Right DPad Up  
 
+## Wave Runner GP
+The game uses 4 axises instead of 2: Accel/Throttle, Steering, Pitch and Roll. The most important ones are Throttle and Steering, as it is not clear yet about what Pitch/Roll values are used for here.
+
+Note that the setup involves that the Throttle axis is like an handlebar, so center is actually like an half-way throttle; you will need to push it to one way to Brake/stop Throttling (which is needed to select the other 2 courses instead of auto-selecting the first one), and push it to the other way to full Throttle.
+
+| Button        | Mapping       | DC name equivalent  |
+| ------------- |:-------------:|---------------------|
+| Left Stick X | Steeting   | Left Stick X   |
+| Left Stick Y | Throttle/Accel   | Left Stick Y   |
+| Right Stick X | Roll  | Right Stick X   |
+| Right Stick Y | Pitch    | Right Stick Y   |
+| Up | View Button   | D-Pad Up   |
