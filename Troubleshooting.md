@@ -34,7 +34,9 @@ Most of the games have different button configurations, and the standard Dreamca
 There's an complete list of error codes for NAOMI avaliable [here](https://wiki.arcadeotaku.com/w/Sega_NAOMI_Error_Codes), and here are some few ones that may appear, which can be solved easily.
 
 ### ERROR 01:
-This means the game's ZIP might be faulty or lacking of a CHD file in the case of GD-ROM games. Try updating your romset to the latest version to avoid this.
+This means the game's ZIP might be faulty or lacking of a CHD file in the case of GD-ROM games. Try updating your romset to the latest version to avoid this, also make sure the CHD file is on the folder named as the game's ZIP.
+
+For example: Monkey Ball (monkeyba, GDS-0008), its corresponding CHD with the name 'gds-0008' must be in a folder named 'monkeyba'. Note that both the ZIP and the folder must be in the same path.
 
 ### ERROR 02:
 This means the game wasn't designed for regions outside Japan. To fix this, just change the region to 'Japan' in the options.
