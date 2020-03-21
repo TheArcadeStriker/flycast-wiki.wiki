@@ -27,8 +27,10 @@ Most of the games have different button configurations, and the standard Dreamca
 
 ### Specific mappings (exclusive to certain games/game series)
 * [Alien Front (alienfnt)](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Button-mapping-guide-for-NAOMI-&-Atomiswave-games#alien-front)
+* [Guilty Gear games (ggx, ggx15, ggxx, etc)](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Button-mapping-guide-for-NAOMI-&-Atomiswave-games#guilty-gear)
 * [Gun Survivor 2 (gunsur2)](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Button-mapping-guide-for-NAOMI-&-Atomiswave-games#gun-survivor-2)
-* Wave Runner GP (wrungp) — TO-DO: figure out the appropriate mappings for this game
+* [Melty Blood & Akatsuki Blitzkampf (mbaa, ausfache, etc)](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Button-mapping-guide-for-NAOMI-&-Atomiswave-games#melty-bloodakatsuki-blitzkampf)
+* [Wave Runner GP (wrungp)](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Button-mapping-guide-for-NAOMI-&-Atomiswave-games#wave-runner-gp)
 
 ## Error Codes (Naomi)
 There's an complete list of error codes for NAOMI avaliable [here](https://wiki.arcadeotaku.com/w/Sega_NAOMI_Error_Codes), and here are some few ones that may appear, which can be solved easily.
