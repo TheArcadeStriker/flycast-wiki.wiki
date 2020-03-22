@@ -10,8 +10,8 @@ As seen in [flyinghead's repo for flycast](https://github.com/flyinghead/flycast
 
 ## What does flycast run?
 Flycast supports the following:
-* SEGA Dreamcast games (CDI, GDI, CHDv5)
-* SEGA Dreamcast games with WinCE (experimental)
+* SEGA Dreamcast games (CHD, CDI, GDI, CUE)
+* SEGA Dreamcast games using WinCE
 * SEGA NAOMI games (.zip)
 * SEGA NAOMI GD-ROM games (.zip and .chd)
 * Sammy Atomiswave games (.zip)
