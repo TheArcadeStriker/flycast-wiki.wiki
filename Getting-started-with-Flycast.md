@@ -1,10 +1,10 @@
 This page will have most if not all the information you need to getting started with using flycast.
 
 # Requisites and important files
-Flycast has builds avaliable for Ubuntu, Mac OSX, Android and Windows x64, all of which can be downloaded [right here](https://github.com/flyinghead/flycast) (because of course you need to download the emulator in first place, and extract it on its folder). So about hardware/software requeriments, you'd need any of these operating systems (sorry 32-bit Windows users), and an GPU that supports OpenGL 3.1 (this needs verification). You will also need the Dreamcast and NAOMI/Atomiswave BIOS for their respective games, and the games themselves. Homebrew is also compatible.
+Flycast has builds avaliable for Ubuntu, Mac OSX, Android and Windows x64, all of which can be downloaded [right here](https://github.com/flyinghead/flycast) (because of course you need to download the emulator in first place, and extract it on its folder). So about hardware/software requeriments, you'd need any of these operating systems (sorry 32-bit Windows users), and a GPU that supports OpenGL 3.0 or Open GL ES 2.0. A Dreamcast BIOS file is optional but NAOMI and Atomiswave BIOS files are required. Of course you'll also need the game media. Homebrew is also compatible.
 
 ### Dreamcast main files
-Flycast needs the Dreamcast BIOS file to be present, named "dc_boot.bin" and located inside a folder named "data" inside Flycast's folder. The following is an table of Dreamcast files, all of which (excepting dc_boot.bin) are generated and used by the emulator (so, for example, it is recommended that you only have an dc_boot.bin file inside if you are starting, unless you are importing your stuff from another setup):
+The Dreamcast BIOS file, if present, should be named "dc_boot.bin" and located inside a folder named "data" inside Flycast's folder. The following is a table of Dreamcast files, all of which (excepting dc_boot.bin) are generated and used by the emulator (so, for example, it is recommended that you only have an dc_boot.bin file inside if you are starting, unless you are importing your stuff from another setup):
 
 | File       | Function       |
 | ------------- |---------------|
@@ -24,7 +24,7 @@ To run SEGA NAOMI and Sammy Atomiswave games, you also need the corresponding BI
 | awbios.zip | For all Atomiswave games   |
 
 # Main Interface
-After you have added the mandatory BIOS file for Dreamcast (and NAOMI/Atomiswave if going to use that), you can open the emulator, and you should be greeted by this screen:
+After you have added the BIOS file for Dreamcast (and NAOMI/Atomiswave if going to use that), you can open the emulator, and you should be greeted by this screen:
 
 ![](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/screenshots/screenshot-FirstTime.png)
 
