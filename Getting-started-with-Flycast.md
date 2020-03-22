@@ -10,7 +10,6 @@ Flycast needs the Dreamcast BIOS file to be present, named "dc_boot.bin" and loc
 | ------------- |---------------|
 | dc_boot.bin       | Main BIOS       |
 | dc_nvmem.bin       | Console internal memory data; like clock, language      |
-| dc_flash.bin       | Console ID data (not sure if still used)      |
 | VMU_save_XY.bin    | VMU save files; X for controller port and Y for slot (for example, A1, C1, D2)       |
 
 For the dc_boot.bin file, any bios file from any region is compatible; but it also works with an devkit BIOS (which has an alternate boot sequence) and with the Custom 1.031.00 bios (jc-bootROM-retail-v1.031.bin or jc-bootROM-devkit-v1.031.bin); the only requirement being that the bios file is named "dc_boot.bin".
