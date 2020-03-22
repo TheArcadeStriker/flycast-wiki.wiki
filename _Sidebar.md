@@ -3,7 +3,7 @@
   * [Getting Started](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Getting-started-with-Flycast)
   * [Features and Important Info](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Features-and-Important-Information)
     * [Settings](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Settings)
-    * Verifying Arcade ROMs
+    * [Verifying Arcade ROMs](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Verifying-Arcade-ROMs)
     * [Arcade Button Mapping](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Button-mapping-guide-for-NAOMI-&-Atomiswave-games)
    * [Troubleshooting](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Troubleshooting/)
 
