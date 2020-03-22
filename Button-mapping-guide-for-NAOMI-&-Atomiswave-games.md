@@ -69,6 +69,7 @@ Note that if you present issues with the steering being stuck to the right, that
 This applies to:
 * Guilty Gear X (this game doesn't use Button 5)
 * Guilty Gear X Ver 1.5 (this game doesn't use Button 5)
+* Guilty Gear Isuka
 * Guilty Gear XX and all variations.
 
 Note that the control mappings for these games actually can be changed internally through the test mode to use an different button arrangement.
