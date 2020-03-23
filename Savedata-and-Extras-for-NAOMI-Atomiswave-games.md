@@ -1,7 +1,8 @@
 # Extras? What extras?
 You see, sometimes arcade games have certain features or unlockables that need to be enabled with an password through the test menu, or are time-enabled (need to have the machine powered or boot the machine an amount of times). However, as these games are emulated, you can actually use an savedata/eeprom file from someone else that has already enabled said unlockables. In this case, there will be some few savedata files provided for certain games that have extras unlocked.
 
-### Capcom VS. SNK Millenium Fight 2000 (capsnk)
+All of these should go inside the data folder at the root of flycast's folder, since that's where EEPROM/saves get stored.
 
+### [Capcom VS. SNK Millenium Fight 2000 (capsnk)](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/savedatas/capsnk.zip.eeprom)
 All EX characters (except Ryu, which doesn't have an EX mode) and Ratio 4 characters (Akuma, Evil Ryu, Iori) unlocked.
 Outside of that, it's an clean save, without any coins or records registered.
