@@ -22,6 +22,8 @@ Doesn't support SEGA NAOMI 2, Hikaru, or SEGA System SP games.
 ## Does it have command-line support?
 It can open games through drag-and-dropping over the .exe file, using an batch file or through the command-line. For example, if you have an Marvel VS. Capcom 2 ROM at the root Flycast folder and you have an flycast.exe file, if you type `flycast.exe mvsc2.zip` on the command-line, flycast should open with Marvel VS Capcom 2 booting; as long as you have the NAOMI BIOS installed.
 
+In any case, it is recommended to check [this page](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Configuration-files-and-command-line-parameters#launching-game-from-command-linebatch) for more information about using command-line parameters to load games, as well as do things like starting the emulator in fullscreen and/or with certain settings enabled.
+
 ## How can I start the emulator in full-screen mode?
 Just set it in full-screen (by pressing Alt+Enter), and if you close the emulator while fullscreen, the next time it will open in fullscreen.
 
