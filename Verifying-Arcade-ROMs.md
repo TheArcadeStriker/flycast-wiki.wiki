@@ -8,3 +8,9 @@ In any case, here there will be avaliable screenshots for many of the NAOMI/AW R
 [Cyber-Troopers Virtual-On Oratorio Tangram M.S.B.S. 5.66 (vonot)](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/images/romcaptures/vonot.PNG)
 
 [Wave Runner GP (wrungp)](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/images/romcaptures/wrungp.PNG)
+
+## NAOMI GD-ROM
+
+Monkey Ball (GDS-0008)
+* 317-0307-com.pic
+* GD-ROM: gds-0008.chd
