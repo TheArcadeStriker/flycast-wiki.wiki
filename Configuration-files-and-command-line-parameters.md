@@ -29,3 +29,11 @@ The options avaliable here are useful to change the window size (width and heigh
 | height    | number   |
 | maximized    | no/yes  |
 | width    | number  |
+
+Flycast supports loading games through drag-and-dropping over the .exe file, using an batch file or through the command-line. For example, if you have an Marvel VS. Capcom 2 ROM at the root Flycast folder and you have an flycast.exe file, if you type `flycast.exe mvsc2.zip` on the command-line, flycast should open with Marvel VS Capcom 2 booting; as long as you have the NAOMI BIOS installed. Essentially, by putting the flycast's executable filename alongside the name of the ROM file, relative path OR the full path, flycast should load it. Note that if the filename or file path has spaces, you should enclose it in quotes. Here's some examples:
+* `flycast mvsc2.zip` (flycast.exe + filename; on Windows you can just use the exe filename and will still run)
+* `flycast.exe "games/dreamcast/Daytona USA (USA).chd"` (flycast.exe + path to game inside root folder; note that game path is enclosed in quotes)
+* `flycast.exe "C:\Emulators\flycast\games\dreamcast\Dennou Senki - Virtual-On - Oratorio Tangram (Japan)\Dennou Senki - Virtual-On - Oratorio Tangram (Japan).gdi"` (flycast.exe + FULL path to game; absurdly long in this case but it also works; note that game path is enclosed in quotes)
+* `"C:\Emulators\flycast\flycast.exe" "C:\mvsc2.zip"`(FULL path for flycast.exe + path to game, which in this example is in C:\ root; note that game path is enclosed in quotes)
+* `C:\Emulators\flycast\flycast.exe C:\mvsc2.zip`(FULL path for flycast.exe + path to game, which in this example is in C:\ root; note that game path ISN'T enclosed in quotes because there are no spaces in either path, but it is valid to enclose in quotes as shown in the previous example)
+
