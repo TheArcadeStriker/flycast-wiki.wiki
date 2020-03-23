@@ -30,3 +30,8 @@ All characters unlocked. No coins nor records registered.
 
 ### [The King of Fighters XI (kofxi)](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/savedatas/kofxi.zip.nvmem)
 All extra characters available (Adelheid, Gyazu, Silver, Gai and Hayate). The method used to unlock them is similar to the one in NeoGeo Battle Colliseum, requiring a certain amount of days after power-on. No coins nor records registered.
+
+### [The Rumble Fish 2 (rumblef2)](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/savedatas/rumblef2.zip.nvmem)
+Extra characters Greed, Hazama and Beatrice (which only can be selected with an character code if the other two are already enabled) and extra modes Time Attack and Survival unlocked. No coins nor records registered.
+
+To play as Beatrice, move the cursor to Hazama, then press Upx4, Rightx2, Downx4, Leftx2, and finally Down. To play Time Attack mode, hold both punch buttons and then press Start at the Title Screen. To play Survival mode, do the same but holding both kick buttons instead.
