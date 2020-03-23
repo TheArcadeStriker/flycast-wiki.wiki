@@ -26,6 +26,10 @@ Note that almost all of the games actually use Button 3 and Button 6, except tha
 | ------------- |:-------------:|---------------------|
 | Marvel VS. Capcom 2      | Assist 1   | Button 3  |
 | Marvel VS. Capcom 2      | Assist 2   | Button 6  |
+| NeoGeo Battle Coliseum    | Change Partner | Button 3  |
+| The King of Fighters XI    | Knockdown   | Button 3  |
+| The Rumble Fish      | Dodge   | Button 3  |
+| The Rumble Fish 2    | Dodge   | Button 3  |
 
 ## 6-button fighting games
 This applies to:
@@ -138,6 +142,15 @@ This applies to:
 | Button 3      | Button C (Strong Attack)  | X  |
 | Button 4      | Button D (Shield/Parry)    | Y  |
 | Button 5      | Button E (A+B+C/Macro)  | Right DPad Up  
+
+## Outtrigger
+Outtrigger works with using the button mappings in Port A for an standard controller, and aiming is controlled with the mouse. Light-Gun needs to be enabled in Port B, or else the mouse won't aim.
+
+| Button        | Mapping       | DC name equivalent  |
+| ------------- |:-------------:|---------------------|
+| Button 1      | Fire  | A  |
+| Button 2      | Change Weapon  | B  |
+| Button 3      | Jump  | X  |
 
 ## Wave Runner GP
 The game uses 4 axises instead of 2: Accel/Throttle, Steering, Pitch and Roll. The most important ones are Throttle and Steering, as it is not clear yet about what Pitch/Roll values are used for here.
