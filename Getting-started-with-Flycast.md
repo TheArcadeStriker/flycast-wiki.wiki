@@ -37,4 +37,7 @@ You can also add as many folders as you want; this is useful to keep an order be
 # Now what's next?
 At this point, the only thing remaining is to tweak/configure the emulator to your liking, configure the controls to your taste, and then enjoy your games! An rundown about the settings, about what does each one do and how to configure controls, will be added on a separate page dedicated to the Settings sub-menu.
 
+## Note for NAOMI & Atomiswave games
+Flycast has support for MAME roms; both .zip and .7z, which means that you can use these over the legacy .DAT/.LST ROMs just fine. In the case of NAOMI GD-ROMS, the .CHD needs to be in a folder with the same name and in the same place as the ROM. For example, if you have Monkey Ball in an `games` folder, it should look like you have `games/monkeyba.zip` or `games/monkeyba.7z`; and the CHD should be in `games/monkeyba`; which would look like `games/monkeyba/gds-0008.chd`.
+
 I hope that you enjoy!
