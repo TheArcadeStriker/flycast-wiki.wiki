@@ -6,10 +6,8 @@ If something goes wrong when trying to run a game, you should follow these basic
 4. Use a real BIOS and uncheck `Advanced > HLE BIOS`
 
 # Input/Controller Troubleshooting
-## Flycast doesn't detect my gamepad/controller/joystick!
-On Windows, Flycast only supports XInput controllers (and standard Keyboard and Mouse devices), which means that if you have an DInput controller (most of the time, an non-Xbox controller), you need to use an XInput emulator like [x360ce](https://www.x360ce.com) or [WoJ's XInput Emulator](https://www.softpedia.com/get/PORTABLE-SOFTWARE/Gaming-Related/World-of-Joysticks-XInput-Emulator.shtml); or use an tool like [antimicro](https://github.com/AntiMicro/antimicro/releases) to simulate using an keyboard through your controller.
-
-Note that this ideally shouldn't be needed anymore in an future update that adresses this.
+## I can't map my keyboard/D-Pad to the Analog Sticks!
+Currently, Flycast only allows you to map analog axises to analog sticks (Left Stick and Right Stick), which means you can't map your keyboard, d-pad or buttons to them yet. There's an exception for Left and Right Triggers, which are avaliable to be mapped to digital inputs (buttons and keyboard).
 
 ## The controls for most NAOMI/Atomiswave games are messed up!
 Most of the games have different button configurations, and the standard Dreamcast mapping often mismatch (are awkward to use or have missing controls) with certain games. This can be solved by using the "Arcade Button names" option in the Controller Mapping screen, and then refer to the specified pages for the corresponding games:
