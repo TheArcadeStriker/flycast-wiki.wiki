@@ -19,6 +19,9 @@ Outside of that, it's an clean save, without any coins or records registered.
 ### [NeoGeo Battle Colliseum (ngbc)](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/savedatas/ngbc.zip.nvmem)
 All characters unlocked, which required the machine to be active for at least 74 days since power-on. No coins nor records registered.
 
+### [Power Stone 2 (pstone2)](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/savedatas/pstone2.zip.eeprom)
+All time-release characters and secret character Pride unlocked. No coins nor records registered.
+
 ### [Project Justice / Moero Justice Gakuen (pjustic)](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/savedatas/pjustic.zip.eeprom)
 All characters unlocked. No coins nor records registered.
 
