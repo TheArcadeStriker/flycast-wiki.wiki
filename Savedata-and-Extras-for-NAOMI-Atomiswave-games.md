@@ -13,7 +13,7 @@ Outside of that, it's an clean save, without any coins or records registered.
 Note that the unlocks on this save only seem to work if the Region is set to USA; and these may reset if the game is loaded with another region. Saves for the other regions may be provided if necessary or requested.
 
 ### [Faster than Speed (ftspeed)](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/savedatas/ftspeed.zip.nvmem)
-Enables the previously locked Type X, XI and XII cars. Those might be useful for the difficult tracks. No coins nor records registered.
+Enables the previously locked Type X, XI and XII cars. Those might be useful for the difficult tracks. No coins nor records registered, plus that none of the other settings were changed in this save, except that you only need one coin to play instead of three.
 
 ### [Marvel VS. Capcom 2 (mvsc2)](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/savedatas/mvsc2.zip.eeprom)
 All 56 characters avaliable from the beginning, machine registered on Level 84 (USA) after using the 4 USA passwords.
