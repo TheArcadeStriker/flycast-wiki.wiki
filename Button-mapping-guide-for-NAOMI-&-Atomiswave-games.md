@@ -20,7 +20,12 @@ This applies to:
 | Button 4      | Light Kick    | Y  |
 | Button 5      | Strong Kick   | Right DPad Up  |
 
-Note that almost all of the games actually use Button 3 and Button 6, except that their use depends of the game.
+Note that almost all of the games actually use Button 3 and Button 6, except that their use depends of the game. It goes like the following:
+
+| Game        | Mapping       | Button  |
+| ------------- |:-------------:|---------------------|
+| Marvel VS. Capcom 2      | Assist 1   | Button 3  |
+| Marvel VS. Capcom 2      | Assist 2   | Button 6  |
 
 ## 6-button fighting games
 This applies to:
@@ -67,7 +72,7 @@ The following games require a keyboard to play:
 * La Keyboard
 * The Typing of the Dead
 
-The emulator should automatically use an inserted keyboard to emulate the game. However, it is recommended that you set Port A (or all ports) to None in order to avoid keyboard inputs interfering with the keyboard emulation itself.
+The emulator should automatically use an inserted keyboard to emulate the game. It is recommended that you unbind your keyboard (Port: None) to avoid keyboard mappings interfering with the keyboard emulation itself.
 
 ## Alien Front
 Note that if you present issues with the steering being stuck to the right, that's because you need to go to Test Mode > Game Test Mode > Input Calibration and calibrate the axis. After that, it should work fine.
