@@ -3,6 +3,25 @@ This contains info related about what are the control mappings for each NAOMI/At
 
 Also, all of these games should use D-Pad for movement, unless stated otherwise (for example, the analog axises being mentioned for steering/moving on the table; or another input method being used).
 
+## 4-button fighting games
+This applies to:
+* Capcom VS. SNK Millenium Fight 2000
+* Capcom VS. SNK Millenium Fight 2000 Pro
+* Marvel VS. Capcom 2
+* NeoGeo Battle Coliseum
+* The King of Fighters Neowave
+* The King of Fighters XI
+* The Rumble Fish, The Rumble Fish 2
+
+| Button        | Mapping       | DC name equivalent  |
+| ------------- |:-------------:|---------------------|
+| Button 1      | Light Punch   | A  |
+| Button 2      | Strong Punch  | B  |
+| Button 4      | Light Kick    | Y  |
+| Button 5      | Strong Kick   | Right DPad Up  |
+
+Note that almost all of the games actually use Button 3 and Button 6, except that their use depends of the game.
+
 ## 6-button fighting games
 This applies to:
 * Capcom VS SNK 2
@@ -48,7 +67,7 @@ The following games require a keyboard to play:
 * La Keyboard
 * The Typing of the Dead
 
-In the options, 'Keyboard' must be assigned to Port A (you might want to assign Port B as well for a 2-player match). For Android users, an external Bluetooth or OTG keyboard is required.
+The emulator should automatically use an inserted keyboard to emulate the game. However, it is recommended that you set Port A (or all ports) to None in order to avoid keyboard inputs interfering with the keyboard emulation itself.
 
 ## Alien Front
 Note that if you present issues with the steering being stuck to the right, that's because you need to go to Test Mode > Game Test Mode > Input Calibration and calibrate the axis. After that, it should work fine.
