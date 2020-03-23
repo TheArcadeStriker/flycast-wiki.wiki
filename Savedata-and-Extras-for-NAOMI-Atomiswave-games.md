@@ -6,3 +6,7 @@ All of these should go inside the data folder at the root of flycast's folder, s
 ### [Capcom VS. SNK Millenium Fight 2000 (capsnk)](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/savedatas/capsnk.zip.eeprom)
 All EX characters (except Ryu, which doesn't have an EX mode) and Ratio 4 characters (Akuma, Evil Ryu, Iori) unlocked.
 Outside of that, it's an clean save, without any coins or records registered.
+
+### [Marvel VS. Capcom 2 (mvsc2)](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/savedatas/mvsc2.zip.eeprom)
+All 56 characters avaliable from the beginning, machine registered on Level 84 (USA) after using the 4 USA passwords.
+Outside of that, it's an clean save, without any coins or records registered.
