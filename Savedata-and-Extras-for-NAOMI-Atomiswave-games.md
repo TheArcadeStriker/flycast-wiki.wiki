@@ -15,3 +15,9 @@ Note that the unlocks on this save only seem to work if the Region is set to USA
 ### [Marvel VS. Capcom 2 (mvsc2)](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/savedatas/mvsc2.zip.eeprom)
 All 56 characters avaliable from the beginning, machine registered on Level 84 (USA) after using the 4 USA passwords.
 Outside of that, it's an clean save, without any coins or records registered.
+
+### [NeoGeo Battle Colliseum (ngbc)](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/savedatas/ngbc.zip.nvmem)
+All characters unlocked, which required the machine to be active for at least 74 days since power-on. No coins or record registered.
+
+### [The King of Fighters XI (kofxi)](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/savedatas/kofxi.zip.nvmem)
+All characters available. The method used to unlock them is similar to the one in NeoGeo Battle Colliseum, requiring a certain amount of days after power-on. No coins or records registered.
