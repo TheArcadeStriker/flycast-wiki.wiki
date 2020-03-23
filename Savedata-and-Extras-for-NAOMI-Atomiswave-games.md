@@ -3,9 +3,11 @@ You see, sometimes arcade games have certain features or unlockables that need t
 
 All of these should go inside the data folder at the root of flycast's folder, since that's where EEPROM/saves get stored.
 
-### [Capcom VS. SNK Millenium Fight 2000 (capsnk)](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/savedatas/capsnk.zip.eeprom)
-All EX characters (except Ryu, which doesn't have an EX mode) and Ratio 4 characters (Akuma, Evil Ryu, Iori) unlocked.
+### [Capcom VS. SNK Millenium Fight 2000 (capsnk)](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/savedatas/capsnk.zip.eeprom) **[USA Region]**
+All EX characters and Ratio 4 characters (Akuma, Evil Ryu, Iori) unlocked.
 Outside of that, it's an clean save, without any coins or records registered.
+
+Note that the unlocks on this save only seem to work if the Region is set to USA; and these may reset if the game is loaded with another region. Saves for the other regions may be provided if necessary or requested.
 
 ### [Marvel VS. Capcom 2 (mvsc2)](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/savedatas/mvsc2.zip.eeprom)
 All 56 characters avaliable from the beginning, machine registered on Level 84 (USA) after using the 4 USA passwords.
