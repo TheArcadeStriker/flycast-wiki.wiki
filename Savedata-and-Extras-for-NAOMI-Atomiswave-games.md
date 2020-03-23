@@ -3,6 +3,9 @@ You see, sometimes arcade games have certain features or unlockables that need t
 
 All of these should go inside the data folder at the root of flycast's folder, since that's where EEPROM/saves get stored.
 
+### [Cannon Spike/GunSpike (cspike)](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/savedatas/cspike.zip.eeprom)
+Initially, B.B. Hood and Mega Man were unavailable to play for some reason (unlike in the DC version which gave the player the option to select them without unlocking anything). This save has both characters enabled.
+
 ### [Capcom VS. SNK Millenium Fight 2000 (capsnk)](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/savedatas/capsnk.zip.eeprom) **[USA Region]**
 All EX characters and Ratio 4 characters (Akuma, Evil Ryu, Iori) unlocked.
 Outside of that, it's an clean save, without any coins or records registered.
