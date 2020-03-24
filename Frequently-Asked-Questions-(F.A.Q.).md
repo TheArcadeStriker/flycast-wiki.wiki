@@ -12,9 +12,9 @@ As seen in [flyinghead's repo for flycast](https://github.com/flyinghead/flycast
 Flycast supports the following:
 * SEGA Dreamcast games (CHD, CDI, GDI, CUE)
 * SEGA Dreamcast games using WinCE
-* SEGA NAOMI games (.zip)
-* SEGA NAOMI GD-ROM games (.zip and .chd)
-* Sammy Atomiswave games (.zip)
+* SEGA NAOMI games (.zip, .7z, .dat/.lst)
+* SEGA NAOMI GD-ROM games (.zip, .7z, .dat/.lst and .chd)
+* Sammy Atomiswave games (.zip, .7z)
 
 ## What doesn't flycast run?
 Doesn't support SEGA NAOMI 2, Hikaru, or SEGA System SP games.
