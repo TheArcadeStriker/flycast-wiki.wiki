@@ -3,6 +3,25 @@ Some few NAOMI games have an option to use an VMU, as originally there were cabi
 * Most if not all games will disable or hide the VMU usage option if the Region is NOT set to Japan; so that means you have to use the Japan region in order to use it.
 * All games read the VMU from the B1 slot (for Player 1; if the game supports an second VMU for Player 2, it will use the C1 slot). This means that the game files to be used need to be saved to B1 (or C1 for Player 2), and the corresponding controller and VMUs must be enabled.
 
+### Games known to have VMU support
+* Cannon Spike/Gunspike (cspike)
+* Capcom VS. SNK Millenium Fight 2000 (capsnk)
+* Capcom VS. SNK Millenium Fight 2000 Pro (cvsgd)
+* Capcom VS. SNK 2 Millionaire Fighting 2001 (cvs2)
+* Cyber Troopers Virtual-On Oratorio Tangram M.S.B.S. 5.66 (vonot)
+* Marvel VS. Capcom 2 (mvsc2)
+* Power Stone 2 (pstone2)
+* Project Justice/Moero Justice Gakuen (pjustic)
+* Street Fighter Zero 3 Upper (sfz3ugd)
+
+### Games confirmed with emulated/working VMU support
+* Capcom VS. SNK Millenium Fight 2000 (capsnk)
+* Capcom VS. SNK Millenium Fight 2000 Pro (cvsgd)
+* Capcom VS. SNK 2 Millionaire Fighting 2001 (cvs2)
+* Cyber Troopers Virtual-On Oratorio Tangram M.S.B.S. 5.66 (vonot)
+* Project Justice/Moero Justice Gakuen (pjustic)
+* Street Fighter Zero 3 Upper (sfz3ugd)
+
 ## Capcom VS. SNK Millenium Fight 2000 Pro (cvsgd)
 * Compatible with: Capcom VS. SNK Pro for Dreamcast (which is Japan only)
 * Features: Using your custom colors saved in the VMU with the Color Edit mode
