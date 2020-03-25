@@ -42,7 +42,11 @@ In any case, here there will be avaliable screenshots for many of the NAOMI/AW R
 [Wave Runner GP [wrungp]](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/images/romcaptures/wrungp.PNG)
 
 ## NAOMI GD-ROM
+In the case of NAOMI GD-ROM games, as they come as an .zip/.7z and .CHD pair, there will be an index of games, with the contents of the .zip file, and the name of the CHD file that is paired with it (along with the MD5 checksum of said file).
 
-Monkey Ball (GDS-0008)
+Capcom Vs SNK 2 Mark of the Millenium 2001 (USA) (GDL-0008) [cvs2]
+* 317-5078-com.pic
+
+Monkey Ball (GDS-0008) [monkeyba]
 * 317-0307-com.pic
 * GD-ROM: gds-0008.chd
