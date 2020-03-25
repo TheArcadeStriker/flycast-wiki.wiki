@@ -23,7 +23,7 @@ Depending of what game you are trying to load, you can get these errors:
 
 There are only **TWO** possible reasons for this to happen.
 1. The corresponding BIOS file is missing/not found on the data folder. Please make sure that the BIOS files are located in the right place.
-2. Your BIOS files is outdated/missing files, and you need to get an updated BIOS. The most likely one to happen easily is with Atomiswave games, as said BIOS has **two** files in an updated/proper BIOS, but only one in an old BIOS.
+2. Your BIOS files is outdated/missing files, and you need to get an updated BIOS. The most likely one to happen easily is with Atomiswave games, as said BIOS has **two** files in an updated/proper BIOS, but only one in an old BIOS. Please refer to [this page](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Verifying-your-BIOS-and-Arcade-ROMs#arcade-bios-naomi-and-atomiswave) to check your BIOS files.
 
 ## I get an "Cannot find mpr-23193.ic23s" error or similar!
 If you do get an error like the following when you try opening an NAOMI or Atomiswave game:
