@@ -50,3 +50,10 @@ Capcom Vs SNK 2 Mark of the Millenium 2001 (USA) (GDL-0008) [cvs2]
 Monkey Ball (GDS-0008) [monkeyba]
 * 317-0307-com.pic
 * GD-ROM: gds-0008.chd
+
+## Atomiswave games
+[The King of Fighters XI [kofxi]](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/images/romcaptures/atomiswave/kofxi.PNG)
+
+[The Rumble Fish [rumblef]](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/images/romcaptures/atomiswave/rumblef.PNG)
+
+[The Rumble Fish 2 [rumblef2]](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/images/romcaptures/atomiswave/rumblef2.PNG)
