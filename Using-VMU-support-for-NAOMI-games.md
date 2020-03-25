@@ -10,6 +10,7 @@ Some few NAOMI games have an option to use an VMU, as originally there were cabi
 * Capcom VS. SNK Millenium Fight 2000 Pro (cvsgd)
 * Capcom VS. SNK 2 Millionaire Fighting 2001 (cvs2)
 * Cyber Troopers Virtual-On Oratorio Tangram M.S.B.S. 5.66 (vonot)
+* Heavy Metal Geomatrix
 * Marvel VS. Capcom 2 (mvsc2)
 * Power Stone 2 (pstone2)
 * Project Justice/Moero Justice Gakuen (pjustic)
@@ -18,7 +19,6 @@ Some few NAOMI games have an option to use an VMU, as originally there were cabi
 ### Games confirmed with emulated/working VMU support
 * Capcom VS. SNK Millenium Fight 2000 (capsnk)
 * Capcom VS. SNK Millenium Fight 2000 Pro (cvsgd)
-* Capcom VS. SNK 2 Millionaire Fighting 2001 (cvs2)
 * Cyber Troopers Virtual-On Oratorio Tangram M.S.B.S. 5.66 (vonot)
 * Project Justice/Moero Justice Gakuen (pjustic)
 * Street Fighter Zero 3 Upper (sfz3ugd)
