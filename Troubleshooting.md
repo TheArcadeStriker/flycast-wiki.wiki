@@ -5,6 +5,12 @@ If something goes wrong when trying to run a game, you should follow these basic
 3. Set `Cable` option to `TV Composite`
 4. Use a real BIOS and uncheck `Advanced > HLE BIOS`
 
+# NAOMI/Atomiswave Troubleshooting
+## I get an "Cannot find mpr-23193.ic23s" error or similar!
+If you do get an image like the following when you try opening an NAOMI or Atomiswave game:
+![](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/screenshots/romverify/missingrom.png)
+Then it means that the ROM you are trying to load is missing ROMs; and this means that you have an outdated ROM/ZIP; since this case only happens if your ROM is missing certain files. Flycast uses the latest MAME ROMs, which means that this error is because of using an outdated ROM; and you should re-obtain the ROM from another source and compare it with the captures from the [this page](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Verifying-your-BIOS-and-Arcade-ROMs#naomi-cartridge-games). After that, try loading the game again.
+
 # Input/Controller Troubleshooting
 ## I can't map my keyboard/D-Pad to the Analog Sticks!
 Currently, Flycast only allows you to map analog axises to analog sticks (Left Stick and Right Stick), which means you can't map your keyboard, d-pad or buttons to them yet. There's an exception for Left and Right Triggers, which are avaliable to be mapped to digital inputs (buttons and keyboard).
