@@ -6,9 +6,30 @@ If something goes wrong when trying to run a game, you should follow these basic
 4. Use a real BIOS and uncheck `Advanced > HLE BIOS`
 
 # NAOMI/Atomiswave Troubleshooting
+## I get an "Cannot load BIOS" error!
+Depending of what game you are trying to load, you can get these errors:
+* NAOMI/NAOMI GD-ROM games
+
+![](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/screenshots/romverify/missingnaomi.PNG)
+* Atomsiwave games
+
+![](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/screenshots/romverify/missingawbios.PNG)
+* The House of the Dead 2 [hotd2 and hotd2o]
+
+![](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/screenshots/romverify/missinghod2bios.PNG)
+* Ferrari F355 Challenge (twin/deluxe) [f355twin]
+
+![](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/screenshots/romverify/missingf355bios.PNG)
+
+There are only **TWO** possible reasons for this to happen.
+1. The corresponding BIOS file is missing/not found on the data folder. Please make sure that the BIOS files are located in the right place.
+2. Your BIOS files is outdated/missing files, and you need to get an updated BIOS. The most likely one to happen easily is with Atomiswave games, as said BIOS has **two** files in an updated/proper BIOS, but only one in an old BIOS.
+
 ## I get an "Cannot find mpr-23193.ic23s" error or similar!
-If you do get an image like the following when you try opening an NAOMI or Atomiswave game:
-![](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/screenshots/romverify/missingrom.png)
+If you do get an error like the following when you try opening an NAOMI or Atomiswave game:
+
+![](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/screenshots/romverify/missingrom-cropped.PNG)
+
 Then it means that the ROM you are trying to load is missing ROMs; and this means that you have an outdated ROM/ZIP; since this case only happens if your ROM is missing certain files. Flycast uses the latest MAME ROMs, which means that this error is because of using an outdated ROM; and you should re-obtain the ROM from another source and compare it with the captures from the [this page](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Verifying-your-BIOS-and-Arcade-ROMs#naomi-cartridge-games). After that, try loading the game again.
 
 # Input/Controller Troubleshooting
