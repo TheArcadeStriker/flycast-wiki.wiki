@@ -26,13 +26,14 @@ Some few NAOMI games have an option to use an VMU, as originally there were cabi
 * Compatible with: Capcom VS. SNK Pro for Dreamcast (which is Japan only)
 * Features: Using your custom colors saved in the VMU with the Color Edit mode
 * How to use:
-  * Create an custom color with the Color Edit mode of the Dreamcast game (2 color slots per character)
-  * Save it on the VMU slot B1 (or save it anywhere else; but you have to copy the CVSPro file to VMU B1)
+  * Create an custom color with the Color Edit mode of the Dreamcast game
+  * Save it on the VMU slot B1 (or save anywhere else and copy it later to B1); you have two Color slots avaliable per character, and colors can be saved to either or both at the same time.
   * Load Capcom VS. SNK Pro NAOMI and go to Test Menu, then Game Test Menu
   * Set VM-Kit option to 'SEGA'
-  * Exit both test menus and enter the game as normal; if the VMU is recognized, it should show quickly an VMU image before showing the character select screen
+  * Exit both test menus and enter the game as normal; if the VMU is recognized, it should briefly show an VMU image (and say "ACCESS" on the B1 VMU screen if shown) before showing the character select screen.
   * Characters with avaliable custom colors will have "Color 1" and/or "Color 2" tags on them. You can select Color 1 by pressing LP+HK on the character, and Color 2 by pressing LK+HP.
-  * Enjoy!
+  * Note that you should be able to see the tag of your selected custom color appear floating away if you selected it.
+  * Enjoy your custom colors! (Gouki custom color, E. Ryu custom color)
 
 ## Street Fighter Zero 3 Upper (sfz3ugd)
 * Compatible with: Street Fighter Zero 3 Saikyo-ryu Dojo (Japanese version of SFA3 only). Matching Service version is also compatible.
