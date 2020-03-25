@@ -15,13 +15,14 @@ The Dreamcast BIOS file, if present, should be named "dc_boot.bin" and located i
 For the dc_boot.bin file, any bios file from any region is compatible; but it also works with an devkit BIOS (which has an alternate boot sequence) and with the Custom 1.031.00 bios (jc-bootROM-retail-v1.031.bin or jc-bootROM-devkit-v1.031.bin); the only requirement being that the bios file is named "dc_boot.bin".
 
 ### NAOMI/Atomiswave BIOS files
-To run SEGA NAOMI and Sammy Atomiswave games, you also need the corresponding BIOS files, also being placed inside the aforementioned data folder. Note that these _should_ be from the latest MAME romset in order to work; refer to [this document](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/BiosIndex.txt) to check the required files for each BIOS archive.
+To run SEGA NAOMI and Sammy Atomiswave games, you also need the corresponding BIOS files, also being placed inside the aforementioned data folder. Note that these _should_ be from the latest MAME romset in order to work, and it is **highly** recommended that you check [this page](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Verifying-your-BIOS-and-Arcade-ROMs) to verify the required files for each BIOS archive.
 
 | File       | Function       |
 | ------------- |---------------|
-| naomi.zip | For almost all NAOMI games   |
-| hod2bios.zip | For The House of the Dead 2   |
-| awbios.zip | For all Atomiswave games   |
+| naomi.zip | Almost all NAOMI games   |
+| hod2bios.zip | The House of the Dead 2   |
+| awbios.zip | All Atomiswave games   |
+| f355bios.zip | Ferrari F355 Challenge (twin/deluxe) |
 
 # Main Interface
 After you have added the BIOS file for Dreamcast (and NAOMI/Atomiswave if going to use that), you can open the emulator, and you should be greeted by this screen:
