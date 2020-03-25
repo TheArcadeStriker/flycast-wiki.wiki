@@ -3,5 +3,18 @@ Some few NAOMI games have an option to use an VMU, as originally there were cabi
 * Most if not all games will disable or hide the VMU usage option if the Region is NOT set to Japan; so that means you have to use the Japan region in order to use it.
 * All games read the VMU from the B1 slot (for Player 1; if the game supports an second VMU for Player 2, it will use the C1 slot). This means that the game files to be used need to be saved to B1 (or C1 for Player 2), and the corresponding controller and VMUs must be enabled.
 
+## Capcom VS. SNK Millenium Fight 2000 Pro (cvsgd)
+* Compatible with: Capcom VS. SNK Pro for Dreamcast (which is Japan only)
+* Features: Using your custom colors saved in the VMU with the Color Edit mode
+* How to use:
+  * Create an custom color with the Color Edit mode of the Dreamcast game (2 color slots per character)
+  * Save it on the VMU slot B1 (or save it anywhere else; but you have to copy the CVSPro file to VMU B1)
+  * Load Capcom VS. SNK Pro NAOMI and go to Test Menu, then Game Test Menu
+  * Set VM-Kit option to 'SEGA'
+  * Exit both test menus and enter the game as normal; if the VMU is recognized, it should show quickly an VMU image before showing the character select screen
+  * Characters with avaliable custom colors will have "Color 1" and/or "Color 2" tags on them. You can select Color 1 by pressing LP+HK on the character, and Color 2 by pressing LK+HP.
+  * Enjoy!
+
 ## Street Fighter Zero 3 Upper (sfz3ugd)
-The game will detect the first 3 custom characters set in Entry Mode from an Japanese save of Street Fighter Zero 3 for Dreamcast.
+* Compatible with: Street Fighter Zero 3 Saikyo-ryu Dojo (Japanese version of SFA3 only). Matching Service version is also compatible.
+* Features: Allows you to use the first 3 custom characters slots from set in Entry Mode on the Dreamcast; said custom characters are imported from World Tour mode.
