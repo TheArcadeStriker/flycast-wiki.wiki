@@ -46,6 +46,12 @@ In the case of NAOMI GD-ROM games, as they come as an .zip/.7z and .CHD pair, th
 
 Capcom Vs SNK 2 Mark of the Millenium 2001 (USA) (GDL-0008) [cvs2]
 * 317-5078-com.pic
+* GD-ROM: gdl-0008.chd
+
+Street Fighter Zero 3 Upper (Japan) (GDL-0002) [sfz3ugd]
+* 317-5072-com.pic
+* sfz3ugd-default-eeprom.bin
+* GD-ROM: gdl-0002.chd
 
 Monkey Ball (GDS-0008) [monkeyba]
 * 317-0307-com.pic
