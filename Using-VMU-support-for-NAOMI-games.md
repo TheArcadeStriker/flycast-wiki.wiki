@@ -6,9 +6,9 @@ Some few NAOMI games have an option to use an VMU, as originally there were cabi
 
 ### Games known to have VMU support
 * Cannon Spike/Gunspike (cspike)
-* Capcom VS. SNK Millenium Fight 2000 (capsnk)
-* Capcom VS. SNK Millenium Fight 2000 Pro (cvsgd)
-* Capcom VS. SNK 2 Millionaire Fighting 2001 (cvs2)
+* Capcom Vs. SNK Millenium Fight 2000 (capsnk)
+* Capcom Vs. SNK Millenium Fight 2000 Pro (cvsgd)
+* Capcom Vs. SNK 2 Mârk of the Millenium 2001 (cvs2)
 * Cyber Troopers Virtual-On Oratorio Tangram M.S.B.S. 5.66 (vonot)
 * Heavy Metal Geomatrix
 * Marvel VS. Capcom 2 (mvsc2)
@@ -23,6 +23,11 @@ Some few NAOMI games have an option to use an VMU, as originally there were cabi
 * Project Justice/Moero Justice Gakuen (pjustic)
 * Street Fighter Zero 3 Upper (sfz3ugd)
 
+### Games yet to be emulated/working with VMU support (currently they aren't recognized due to using an different hardware)
+* Capcom Vs. SNK 2 Mârk of the Millenium 2001 (cvs2)
+* Spawn
+
+
 ## Capcom VS. SNK Millenium Fight 2000 Pro (cvsgd)
 * Compatible with: Capcom VS. SNK Pro for Dreamcast (which is Japan only)
 * Features: Using your custom colors saved in the VMU with the Color Edit mode
@@ -36,6 +41,25 @@ Some few NAOMI games have an option to use an VMU, as originally there were cabi
   * [Note that you should be able to see the tag of your selected custom color appear floating away if you selected it.](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/screenshots/naomivmu/cvsgd-12.png)
   * Enjoy your custom colors! Here's the end result, with [Gouki](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/screenshots/naomivmu/cvsgd-13.png) and [E. Ryu](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/screenshots/naomivmu/cvsgd-14.png) using their previously created custom colors.
 
+## Project Justice/Moero Justice Gakuen (pjustic)
+* Compatible with: Moero Justice Gakuen (Japanese versions of Project Justice only)
+* Features: Allows you to use your EDIT characters made through the Nekketsu Nikki board game in the Dreamcast version, which is where you create the custom characters.
+* How to use:
+  * Play the Nekketsu Nikki mode of the Dreamcast version (should be the first option in the menu). Note that it has a lot of untranslated text, so you can either use an FAQ and just go through it as fast as you can. You NEED to finish the 40 turns the board game has and then wait for the CPU matches to end.
+  * Once that is done, keep pressing A until it prompts you to save to an VMU. You can save it to VMU slot B1 (for Player 1) or VMU slot C1 (for Player 2); at this point you are finally saving the EDIT character data in a usable form.
+  * Boot Moero Justice Gakuen NAOMI and go to Test Menu, then Game Test Menu.
+  * Set the VM-Kit option to 'SEGA'
+  * Exit both test menus and enter the game as normal. If the VMUs are recognized with valid files, then not only there should be an EDIT icon avaliable where an Random icon normally is, but it should also show that the VMU is valid, and then allow you to select your custom character.
+  * Enjoy your custom character!
+
 ## Street Fighter Zero 3 Upper (sfz3ugd)
 * Compatible with: Street Fighter Zero 3 Saikyo-ryu Dojo (Japanese version of SFA3 only). Matching Service version is also compatible.
 * Features: Allows you to use the first 3 custom characters slots from set in Entry Mode on the Dreamcast; said custom characters are imported from World Tour mode.
+* How to use:
+  * Play the World Tour mode of the Dreamcast version, which can be progressed as much as you want with your selected character.
+  * When you are done, save the World Tour data to any VMU.
+  * Go to Entry mode and register your World Tour character, then save the game data into VMU slot B1 (for Player 1) or VMU slot C1 (for Player 2).
+  * Boot Street Fighter Zero 3 Upper and go to Test Menu, then Game Test Menu.
+  * Set the VM-Kit option to 'SEGA'
+  * Exit both test menus and enter the game as normal. If the VMUs are recognized with valid files, it should show VMUs with an 'OK' on it, and then show the custom characters in the Entry slots.
+  * Enjoy playing with your World Tour characters!
