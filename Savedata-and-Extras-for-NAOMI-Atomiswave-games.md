@@ -10,6 +10,10 @@ Initially, B.B. Hood and Mega Man were unavailable to play for some reason (unli
 All EX characters and Ratio 4 characters (Akuma, Evil Ryu, Iori) unlocked.
 Outside of that, it's an clean save, without any coins or records registered.
 
+[Screenshot of character select screen without EEPROM (No EX characters or Ratio 4)](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/screenshots/savecaps/capsnk-charsOFF.png)
+
+[Screenshot of character select screen with EEPROM (Normal/EX character tag, and Ratio 4 chars)](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/screenshots/savecaps/capsnk-charsON.png)
+
 Note that the unlocks on this save only seem to work if the Region is set to USA; and these may reset if the game is loaded with another region. Saves for the other regions may be provided if necessary or requested.
 
 ### [Faster than Speed (ftspeed)](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/savedatas/ftspeed.zip.nvmem)
@@ -23,6 +27,10 @@ Outside of that, it's an clean save, without any coins or records registered.
 [Second nvmem file](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/savedatas/mslug6.zip.nvmem2)
 
 NVRAM for Metal Slug 6 with Red Blood enabled, which can't be done through test menu normally. If it doesn't work with just using the first .nvmem file, try using both .nvmem files (the first and the second one).
+
+[Screenshot without NVMEM/Blood Patch](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/screenshots/savecaps/mslug6-bloodOFF.png)
+
+[Screenshot with NVMEM/Blood Patch](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/screenshots/savecaps/mslug6-bloodON.png)
 
 ### [NeoGeo Battle Colliseum (ngbc)](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/savedatas/ngbc.zip.nvmem)
 All characters unlocked, which required the machine to be active for at least 74 days since power-on. No coins nor records registered.
