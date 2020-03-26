@@ -93,6 +93,16 @@ Note that if you present issues with the steering being stuck to the right, that
 | Button 4      | Strafe Left  | Y  |
 | Button 2      | Strafe Right  | B  |
 
+## Cannon Spike
+Note that, unlike the Dreamcast version, you need to press buttons simultaneously to do Heavy Shot (Fire + Lock), Heavy Shot (Attack + Lock), and Special Attack (All three buttons).
+
+| Button        | Mapping       | DC name equivalent  |
+| ------------- |:-------------:|---------------------|
+| Button 1      | Fire   | A  |
+| Button 2      | Attack  | B  |
+| Button 3      | Lock-On | X  |
+| Button 4      | Lock-On   | Y  |
+
 ## Guilty Gear
 This applies to:
 * Guilty Gear X (this game doesn't use Button 5)
@@ -120,6 +130,14 @@ The game uses 3 axises instead of 2: Moving forward/backwards, strafing left/rig
 | Right Stick X | Roll (Starfing)   | Right Stick X   |
 | Button 1      | Gun Button (Orange)  | A  |
 | Button 2      | Gun Trigger (Fire)  | B  |
+
+## Metal Slug 6
+
+| Button        | Mapping       | DC name equivalent  |
+| ------------- |:-------------:|---------------------|
+| Button 1      | Fire   | A  |
+| Button 2      | Jump  | B  |
+| Button 3      | Bomb | X  |
 
 ## Monkey Ball
 This one is here for completion, as you only use the Analog Stick (and the only button used is the Start button, which you need to use to begin in first place).
