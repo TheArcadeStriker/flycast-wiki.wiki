@@ -19,6 +19,11 @@ Enables the previously locked Type X, XI and XII cars. Those might be useful for
 All 56 characters avaliable from the beginning, machine registered on Level 84 (USA) after using the 4 USA passwords.
 Outside of that, it's an clean save, without any coins or records registered.
 
+### [Metal Slug 6 (mslug6)](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/savedatas/mslug6.zip.nvmem)
+[Second nvmem file](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/savedatas/mslug6.zip.nvmem2)
+
+NVRAM for Metal Slug 6 with Red Blood enabled, which can't be done through test menu normally. If it doesn't work with just using the first .nvmem file, try using both .nvmem files (the first and the second one).
+
 ### [NeoGeo Battle Colliseum (ngbc)](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/savedatas/ngbc.zip.nvmem)
 All characters unlocked, which required the machine to be active for at least 74 days since power-on. No coins nor records registered.
 
