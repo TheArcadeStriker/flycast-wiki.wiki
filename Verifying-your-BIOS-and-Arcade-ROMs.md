@@ -58,6 +58,10 @@ Monkey Ball (GDS-0008) [monkeyba]
 * GD-ROM: gds-0008.chd
 
 ## Atomiswave games
+[Guilty Gear X ver. 1.5 [ggx15]](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/images/romcaptures/atomiswave/ggx15.PNG)
+
+[Maximum Speed [maxspeed]](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/images/romcaptures/atomiswave/Maximum%20Speed.PNG)
+
 [The King of Fighters XI [kofxi]](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/images/romcaptures/atomiswave/kofxi.PNG)
 
 [The Rumble Fish [rumblef]](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/images/romcaptures/atomiswave/rumblef.PNG)
