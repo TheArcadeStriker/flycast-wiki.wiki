@@ -170,6 +170,16 @@ Outtrigger works with using the button mappings in Port A for an standard contro
 | Button 2      | Change Weapon  | B  |
 | Button 3      | Jump  | X  |
 
+## Samba de Amigo
+The two sticks act as the maracas (you move them to where you want), and the buttons act as when you swing the maracas (in other words, you have to press the button to hit the notes).
+
+| Button        | Mapping       | DC name equivalent  |
+| ------------- |:-------------:|---------------------|
+| Button 1      | Left Maraca Swing/Button  | A  |
+| Button 2      | Right Maraca Swing/Button  | B  |
+| Left Stick | Left Maraca   | Left Stick    |
+| Right Stick  | Right Maraca  | Right Stick    |
+
 ## Wave Runner GP
 The game uses 4 axises instead of 2: Accel/Throttle, Steering, Pitch and Roll. The most important ones are Throttle and Steering, as it is not clear yet about what Pitch/Roll values are used for here.
 
