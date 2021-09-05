@@ -1,5 +1,6 @@
 # Verifying BIOS files
 This section was made to help into checking that your BIOS are the right ones in order to use them with Flycast.
+**NOTE: The NAOMI Bios section might be outdated right now, I still have to update the information with the checksums of the current NAOMI bios rqeuested in Fightcade2/flycast-dojo (as any other will give a warning about using an incorrect BIOS).**
 
 ## Arcade BIOS (NAOMI and Atomiswave)
 Verifying the BIOS files for the arcade games is **STRONGLY** recommended, and if you are having issues to get NAOMI or Atomiswave to work, there's an high chance that it is related to using an outdated BIOS, which is why this resource is avaliable. If you don't know if your BIOS files are from the latest MAME romset, compare their contents with the screenshots provided, and if they don't match, please re-obtain them from an updated source. If they do match, then you should be fine.
