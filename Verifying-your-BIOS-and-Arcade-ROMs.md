@@ -1,6 +1,6 @@
 # Verifying BIOS files
 This section was made to help into checking that your BIOS are the right ones in order to use them with Flycast.
-**NOTE: The NAOMI Bios section might be outdated right now, I still have to update the information with the checksums of the current NAOMI bios rqeuested in Fightcade2/flycast-dojo (as any other will give a warning about using an incorrect BIOS).**
+## **NOTE: The NAOMI Bios section might be outdated right now, I still have to update the information with the checksums of the current NAOMI bios rqeuested in Fightcade2/flycast-dojo (as any other will give a warning about using an incorrect BIOS).**
 
 ## Arcade BIOS (NAOMI and Atomiswave)
 Verifying the BIOS files for the arcade games is **STRONGLY** recommended, and if you are having issues to get NAOMI or Atomiswave to work, there's an high chance that it is related to using an outdated BIOS, which is why this resource is avaliable. If you don't know if your BIOS files are from the latest MAME romset, compare their contents with the screenshots provided, and if they don't match, please re-obtain them from an updated source. If they do match, then you should be fine.
@@ -24,7 +24,6 @@ In any case, here there will be avaliable screenshots for many of the NAOMI/AW R
 
 ## NAOMI Cartridge games
 [Akatsuki Blitzkampf Ausf. Achse [ausfache]](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/images/romcaptures/ausfache.PNG)
-* MD5: A7AF0A2BDA98A18726AE04AA920649E2
 
 [Alien Front (Rev. T) [alienfnt]](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/images/romcaptures/alienfnt.PNG)
 
