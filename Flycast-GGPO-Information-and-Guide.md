@@ -23,6 +23,14 @@ If you wish to connect to your opponent with a public IPv4 address or through a 
 
 ## Save states
 
+First you should check if Dojo has a save state for you to use first. If not, create your own.
+
+### Save states included in Dojo
+Games with downloadable pre-configured save states will be highlighted in yellow on the ROM selection screen when hosting or joining. Right click on the game in the list and click "Download Savestate". Both players should do this otherwise your game will never be in sync.
+
+You can browse the list of states [here](https://github.com/blueminder/flycast-netplay-savestates).
+
+### Creating a save state for netplay
 This is critical to avoid crashes and desyncs. Do it for every game you play.
 
 1. Start a game offline. Get the game into a state you'd like to begin playing online with (i.e. Character Select). Open the Menu (TAB on Keyboard by default) and click Save State.
@@ -30,47 +38,12 @@ This is critical to avoid crashes and desyncs. Do it for every game you play.
 1. To set this newly-created save state as your netplay default add `.net` to the end of the file name i.e. `ausfache.state.net`
 1. Send it to your opponent to place in their data folder. If both players are using flycast-dojo it will load the state automatically in GGPO netplay.
 
-### Save states included in Dojo
-The following games have save states provided with default settings you will desire to play online comfortably. If your game is not in the list create one for your community and send it in the Flycast Discord so others can use it and be merged to the list for Flycast-dojo updates.
+## Joysticks over GGPO
+Some games such as racing or platformer games require use of the Dreamcast's joysticks. At the time of writing Flycast allows you to optionally enable left joystick inputs over GGPO. Note that due to the nature of analog inputs you may encounter more desyncs or more demanding performance than usual so only use it if it is an absolute requirement to play.
 
-* NAOMI
-  * Akatsuki Blitzkampf Ausf Achse (ausfache.state.net)
-  * Capcom vs. SNK (capsnk.state.net)
-  * Capcom vs. SNK 2 (cvs2.state.net)
-  * Dead or Alive 2 Millennium (doa2m.state.net)
-  * Marvel vs. Capcom 2 (mvsc2.state.net)
-  * Power Stone (pstone.state.net)
-  * Project Justice (pjustic.state.net)
-  * Street Fighter Zero 3 Upper (sfz3ugd.state.net)
-  * Toy Fighter (toyfight.state.net)
-* Atomiswave
-  * Hokuto no Ken (fotns.state.net)
-  * The King of Fighters XI (kofxi.state.net)
-  * The Rumble Fish 2 (rumblef2.state.net)
-  * Samurai Shodown VI (samsptk.state.net)
-* Dreamcast
-  * KenJu - Atomiswave to Dreamcast conversion (KenJu.state.net)
-  * Virtua Fighter 3tb (USA) (Virtua Fighter 3tb (USA).state.net)
+To enable it find the "Left Thumbstick" option in the Dojo settings tab and enable "Horizontal" if you only need left/right (Racing games) or Full if you need all directions of input.
 
-### Other community save states
-The following is a list of save states being used by the community that are not yet packaged with Flycast Dojo. The ROM file name and state name will be specified.
 
-* Dreamcast: CHD file format is the standard unless otherwise noted.
-  * [Cyber Troopers - Virtual-On - Oratorio Tangram](https://www.dropbox.com/s/5rt1e9co2y7ep2e/Cyber%20Troopers%20-%20Virtual-On%20-%20Oratorio%20Tangram%20%28USA%29.state.net?dl=0) (`Cyber Troopers - Virtual-On - Oratorio Tangram (USA).chd`, `Cyber Troopers - Virtual-On - Oratorio Tangram (USA).state.net`)
-    * [Diagram for mapping controls for VOOT on Dreamcast](https://www.dropbox.com/s/xp86s9lj1ie5vgi/VOOT_Twin_Stick.png?dl=0)
-  * [Marvel vs. Capcom 2 Ratio mod (v2)](https://www.dropbox.com/s/r5pou5mft4wm72g/MarvelVsCapcom2_ratio.state.net?dl=0) (`MarvelVsCapcom2_ratio.bin`, `MarvelVsCapcom2_ratio.state.net`)
-  * [Mortal Kombat Gold](https://www.dropbox.com/s/1ydzweyxny0ofmv/Mortal%20Kombat%20Gold%20%28USA%29%20%28Rev%201%29.state.net?dl=0)(`Mortal Kombat Gold (USA) (Rev 1).chd`, `Mortal Kombat Gold (USA) (Rev 1).state.net`)
-  * [Plasma Sword - Nightmare of Bilstein](https://www.dropbox.com/s/1dlakg1s5lk4vh9/Plasma%20Sword%20-%20Nightmare%20of%20Bilstein%20%28USA%29.state.net?dl=0) (`Plasma Sword - Nightmare of Bilstein (USA).chd`, `Plasma Sword - Nightmare of Bilstein (USA).state.net`)
-  * [Soulcalibur](https://www.dropbox.com/s/soqlfg7ty9k2udf/Soulcalibur%20%28USA%29.state.net?dl=0) (`Soulcalibur (USA).chd`, `Soulcalibur (USA).state.net`)
-  * [Tech Romancer](https://www.dropbox.com/s/hl2u7evrebwat2y/Tech%20Romancer%20%28USA%29.state.net?dl=0) (`Tech Romancer (USA).chd`, `Tech Romancer (USA).state.net`)
-
-## Dreamcast devices
-A compatibility tweak for Dreamcast games or games that supported VMU loading:
-
-* Go to the Controls settings tab.
-* Set Device A and B to "Sega Controller" and set C and D to None, with both peripheral options next to the controller choice in ports A and B set to None as well.
-* Use save states when netplaying.
-* In general this tweak doesn't affect gameplay even when it doesn't apply so you should just do it.
 
 ## Common issues
 Issues listed here will be specific to GGPO Networking setups. For general controller support, ROM set questions or emulation tweaks you should read the relevant pages on this wiki and [Flycast Dojo's FAQ](http://flycast.dojo.ooo/faq.html).
@@ -79,3 +52,10 @@ Issues listed here will be specific to GGPO Networking setups. For general contr
 * Game opens a service/test/debug menu: Go to your controller mappings, select Arcade Controls in the drop-down. Find Service, Test, Menu, etc. and click Unmap. Do this for pretty much anything you're not using to avoid problems.
 * Unhandled SH4 Exception: Make sure both players have their Mouse port set to None in the Controls tab.
 * Wrong controller bindings during gameplay: Flycast stores your Dreamcast and Arcade control schemes independently but some games may default to the wrong setting. Make sure that when you set Dreamcast and Arcade controls in the dropdown that the bindings are identical.
+
+### Dreamcast devices
+A compatibility tweak for Dreamcast games or games that supported VMU loading. Helps if you get crashes during loading screens.
+
+* Go to the Controls settings tab.
+* Set Device A and B to "Sega Controller" and set C and D to None, with both peripheral options next to the controller choice in ports A and B set to None as well.
+* Use save states when netplaying.
