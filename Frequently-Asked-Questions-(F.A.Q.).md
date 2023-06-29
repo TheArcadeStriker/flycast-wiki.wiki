@@ -12,7 +12,7 @@ As seen in [flyinghead's repo for flycast](https://github.com/flyinghead/flycast
 Flycast supports the following:
 * SEGA Dreamcast games (CHD, CDI, GDI, CUE) including games based on Windows CE
 * SEGA NAOMI/NAOMI2 games (.zip, .7z)
-* SEGA NAOMI/NAOMI2 GD-ROM games (.zip, .7z, with .chd)
+* SEGA NAOMI/NAOMI2 GD-ROM games (.zip, .7z with .chd)
 * Sammy Atomiswave games (.zip, .7z)
 * Decrypted NAOMI games (.bin, not recommended)
 
