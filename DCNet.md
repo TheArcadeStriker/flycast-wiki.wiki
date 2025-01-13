@@ -7,6 +7,8 @@ To use this feature, you just need to head to the Network tab, enable DCNet, and
 
 **This feature is currently only available in the latest Flycast dev build**, so you need to download that from the [Flycast builds website](https://flyinghead.github.io/flycast-builds/) and specifically download the build at the top of the **dev** list instead of the **master** list.
 
+Note that for it to work, the ISP info stored in the emulated Dreamcast flash should be user "flycast1" or "flycast2" with password "password" (these are set by default by Flycast) - if you change these through a web browser, it won't work.
+
 ## Currently supported games:
 * ChuChu Rocket!
 * DeeDee Planet [Patched CDI version]
