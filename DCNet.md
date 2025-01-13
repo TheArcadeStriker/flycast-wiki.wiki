@@ -19,3 +19,9 @@ Note that for it to work, the ISP info stored in the emulated Dreamcast flash sh
 * StarLancer
 * Toy Racer
 * Worms World Party
+
+Additionally, the following games, while can also work without previous setup without the use of DCNet, are also compatible:
+* F355 Challenge
+* Phantasy Star Online v1 and v2
+* Quake III
+* Mobile Suit Gundam: Federation vs. Zeon [to be fully confirmed]
