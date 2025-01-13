@@ -1,7 +1,7 @@
 ## What is DCNet?
 DCNet is a cloud service dedicated to support select Dreamcast games with online features to be able to play them through Flycast seamlessly without the need of port-forwarding/UPNP configuration.
 
-While connecting to Dreamcast Live servers through Flycast requires game-specific port-forward configurations in routers to be able to succesfully play in most if not all games, DCNet lets you play in any of the supported games from any functional internet connection without previous setup.
+While connecting to Dreamcast Live servers through Flycast requires game-specific port-forward configurations in routers to be able to succesfully play in most if not all games, DCNet lets you play in any of the supported games from any functional internet connection without previous setup as it uses its own servers.
 
 To use this feature, you just need to head to the Network tab, enable DCNet, and access the game's online mode as you normally would.
 
