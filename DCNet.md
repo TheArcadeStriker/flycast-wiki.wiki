@@ -25,3 +25,15 @@ Additionally, the following games, while can also work without previous setup wi
 * Phantasy Star Online v1 and v2
 * Quake III
 * Mobile Suit Gundam: Federation vs. Zeon [to be fully confirmed]
+
+## Games in Alpha support
+
+The following games are in Alpha/Test support, which means they are using very early code, so expect bugs and crashes at the moment.
+* Ooga Booga
+* NFL 2K2
+* NFL 2K1
+* NCAA 2K2
+* NBA 2K2
+* NBA 2K1
+* World Series Baseball 2K2
+* Internet Game Pack
