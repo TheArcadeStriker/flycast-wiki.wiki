@@ -52,8 +52,8 @@ These are your graphics settings. Tweaking these can be helpful from improving p
 
 ###  Texture Filtering: 
  **We got three options here.** Really, unless you want to have a bunch of wierd GFX issues, there is only one option but here it goes. **
-* * **Default =** This is the games default, many times is a mix of nearest neighbor and the bilinear, which is the only option that wont cause issues in games, but there are pros and cons to using the other 2 options. 
-* * **Nearest neighbor** -This method sorts pixels into the nearest place relevant to its placement in the original resolution, in order to display the image at whatever resolution you specify. It is very fast. At integer values (eg, exactly double or quadruple resolution) it's practically "unfiltered". Unfiltered pixels tend to look odd, with some being thicker than others. This can result in pixel art losing clarity, and text may become hard to read, and your image will have a much "Sharper" image, which can show the low resolution artifacts worse.
+* * **Default -** This is the games default, many times is a mix of nearest neighbor and the bilinear, which is the only option that wont cause issues in games, but there are pros and cons to using the other 2 options. 
+* * **Nearest neighbor** - This method sorts pixels into the nearest place relevant to its placement in the original resolution, in order to display the image at whatever resolution you specify. It is very fast. At integer values (eg, exactly double or quadruple resolution) it's practically "unfiltered". Unfiltered pixels tend to look odd, with some being thicker than others. This can result in pixel art losing clarity, and text may become hard to read, and your image will have a much "Sharper" image, which can show the low resolution artifacts worse.
 * * **Bilinear** - This linear filtering method uses color data from the pixels in a nearest-neighbor texture, and combines multiple bits of color data in order to replace some of the pixels with an averaged-out version of the colors, so that the colors gradually switch rather than jump to a new color. Looks better than nearest neighbor for 3D games, giving a "smoother" image. At low resolutions, 2D games tend to become TO blurry at times. This is especially noticeable in 2D games, and 3D games with many real low res textures. Is more resource intensive then Nearest Neighbor.
 
 **"SO, WHAT ONE DO I USE?!"**
@@ -62,7 +62,7 @@ Welp, That is up to you, the game, your display, and your personal choice. I per
 
 *BE AWARE, forcing one or the other, can make graphic glitches. So Default is the recommended way to go here.*
 
-* * **TL;DR** *Default should always be used. It means the game chooses the texture filtering mode for each texture. Other options force one filtering and glitches will occur*
+* * **TL;DR *Default should always be used. It means the game chooses the texture filtering mode for each texture. Other options force one filtering and glitches will occur***
 
 ### Texture Upscaling:
 
