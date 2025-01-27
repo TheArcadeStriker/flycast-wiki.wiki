@@ -22,7 +22,8 @@ These are your graphics settings. Tweaking these can be helpful from improving p
 * **Per Pixel**: The slowest but most accurate option available, ensuring that there are no possible sorting errors. However, it might appear as broken depending of your GPU. If you are running a MALI gpu, their drives for Per Pixel vulkan sorting is non existent AND well known for many years, but we still have no fix on their end. Adreno GPU is VERY hit and miss, but use custom drivers if needed.
 
 ## Rendering Options
-### **Widescreen Options** Flycast has 3 built in ways that can take you 4:3 AR game, and make it full Widescreen (16:9 or larger)
+### Widescreen Options
+ Flycast has 3 built in ways that can take you 4:3 AR game, and make it full Widescreen (16:9 or larger)
 * * **Widescreen**:  Draw Geometry outside of the normal 4:3 aspect ratio.  This "Brute Forces" widescreen and in a good chunk of games, this works perfect, or close enough to perfect that you do not notice much, if anything wrong. A good handful of games that work with this settings, you end up with clipping. This is when the textures load in and out in that new area being drawn in the edges of the screen. Back in the days of the Dreamcast, 16:9 was not big yet, or the hardware limitations may not have allowed for widescreen. So try this first, if it works, your all set. If this shows clipping, move on to the next option
 * * **Widescreen Game Cheats**:  An option that modifies the game’s aspect ratio from 4:3 to 16:9 using a memory value adjustment. Sadly, this technique works only with a limited number of games, but  i  s constantly growing, so always be aware, this is STILL changing, as people are STILL finding codes to achieve this.
 * * **Super Widescreen**: Enabled the widescreen hack to render at full width on the screen if the screen/window aspect radio is greater than 16:9.
