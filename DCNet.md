@@ -47,22 +47,22 @@ The following games are in Alpha/Test support, which means they are using very e
 * World Series Baseball 2K2
 * Internet Game Pack
 
-## Guide to get started in each game  (W.I.P)
+## Guide to get started with DCnet. (W.I.P)
 
 * Go to the Settings page on Flycast, and to the Network tab, and Check the box "DCnet". (If you have issues also make sure you either turn ON or OFF "ENABLE Unpn" as depending on the router you have, this can help it or it can hurt. 
 
 * * With DCnet, you can now connect via Cell Network, and open WIFI, and with the game play running at its native 33.6k modem speeds you will NOT chew up your mobile data plan if you have a data limit.
 
-* * *So, online play on Dreamcast at 33.6k modem speeds mean that you use next to **NO** data. Let us do a little math, shall we? ok let us take the data rate; 33.6 kbps = 4.2 KB/s, which over a time of 1,073,741,824 seconds or 69.4 hours will consume 1 GB of data. The actual time could most likely will be longer due to protocol overhead and connection instability typical of dial-up modems and also the fact that most games are not sending data continually at the max speeds.)  I know what you are thinking, but still it is flawless in most cases with buttery smooth play so this is one of the best and most data savvy ways to play some great games with your friends online.*
+* * *So, online play on Dreamcast at 33.6k modem speeds mean that you use next to **NO** data. with a little math we can take the data rate, 33.6 kbps, make it easier to work with and we get 4.2 KB/s, which over a time of 1,073,741,824 seconds or 69.4 hours will consume 1 GB of data. The actual time will most likely will be much longer due to protocol overhead, how the game works, connection instability typical of dial-up modems, and also the fact that most games are not sending data continually at the max speeds.) Even at these speeds, it is pretty amazing how the gameplay is so smooth.*
 
 ## Guides for individual games to get going. (W.I.P)
 
 
-* **Pod Racer -**When you hit "Network" scroll 2 times to the left, till you are on "ACCOUNT 1" then once you dial in you MUST MAKE A NEW NAME, and then once that is done, you are able to use that name/pass combo to just login each time after, but this game you actually have to register the name you select, again, 6 digit name and pass please.
+* **Pod Racer -** When you hit "Network" scroll 2 times to the left, till you are on "ACCOUNT 1" then once you dial in you MUST MAKE A NEW NAME, and then once that is done, you are able to use that name/pass combo to just login each time after, but this game you actually have to register the name you select, again, 6 digit name and pass please.
 
-* **Quake III -**Go to OPTIONS from the main menu > Player> and set your name and player here, this is how you will be seen online. make sure you save and load this profile when you boot back in to the game to carry your data with you..
+* **Quake III -** Go to OPTIONS from the main menu > Player> and set your name and player here, this is how you will be seen online. make sure you save and load this profile when you boot back in to the game to carry your data with you..
 
-* **Toy Racer -** Will ask you for a Nickname to show you in games, and also asks for a password, for this game ANY password works. Type anything, even  a single letter, will breeze you thru.
+* **Toy Racer - ** Will ask you for a Nickname to show you in games, and also asks for a password, for this game ANY password works. Type anything, even  a single letter, will breeze you thru.
 
 * **Monaco Grand Prix -** Online requires you to hit "NEW USER" and register your nick and pass, use 6 chars minimum, then you can use this name after the initial creation to just "Connect" with every time after.
 
