@@ -53,7 +53,9 @@ The following games are in Alpha/Test support, which means they are using very e
 
 * * With DCnet, you can now connect via Cell Network, and open WIFI, and with the game play running at its native 33.6k modem speeds you will NOT chew up your mobile data plan if you have a data limit.
 
-* * *So, online play on Dreamcast at 33.6k modem speeds mean that you use next to **NO** data. with a little math we can take the data rate, 33.6 kbps, make it easier to work with and we get 4.2 KB/s, which over a time of 1,073,741,824 seconds or 69.4 hours will consume 1 GB of data. The actual time will most likely will be much longer due to protocol overhead, how the game works, connection instability typical of dial-up modems, and also the fact that most games are not sending data continually at the max speeds.) Even at these speeds, it is pretty amazing how the gameplay is so smooth.*
+* * So, online play on Dreamcast at 33.6k modem speeds mean that you use next to **NO** data. With a little math we can take the data rate, 33.6 kbps, make it easier to work with and we get 4.2 KB/s, which over a time of 1,073,741,824 seconds or 69.4 hours will consume 1 GB of data. 
+
+*The actual time will most likely will be much longer due to protocol overhead, how the game works, connection instability typical of dial-up modems, and also the fact that most games are not sending data continually at the max speeds.) Even at these speeds, it is pretty amazing how the gameplay is so smooth.*
 
 ## Guides for individual games to get going. (W.I.P)
 
