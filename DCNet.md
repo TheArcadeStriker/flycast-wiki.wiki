@@ -62,17 +62,17 @@ The following games are in Alpha/Test support, which means they are using very e
 
 * **Quake III -** Go to OPTIONS from the main menu > Player> and set your name and player here, this is how you will be seen online. make sure you save and load this profile when you boot back in to the game to carry your data with you..
 
-* **Toy Racer - ** Will ask you for a Nickname to show you in games, and also asks for a password, for this game ANY password works. Type anything, even  a single letter, will breeze you thru.
+* **Toy Racer -** Will ask you for a Nickname to show you in games, and also asks for a password, for this game ANY password works. Type anything, even  a single letter, will breeze you thru.
 
 * **Monaco Grand Prix -** Online requires you to hit "NEW USER" and register your nick and pass, use 6 chars minimum, then you can use this name after the initial creation to just "Connect" with every time after.
 
-* **F255 Challenge** Has no REQUIRED login info, BUT, go to SETTINGS>GAME OPTIONS> and set your name and country here. Then SAVE on the main menu to save this name profile. THEN on the Main menu go to CAR PROFILE, set any settings for the car, color, and number here (the name shown here is NOT what is seen online) and then SAVE right in this screen. Now normally, you will have to LOAD from the main menu AND load from this CAR PROFILE screen in order to have your name and car info for network play, so ensure you do this, OR just save a save state after you have loaded both, so when you play, you can load state, and that way you can join a game SUPER fast, rather then loading in both spots then trying to get logged on to play before the next race starts.
+* **F255 Challenge -** Has no REQUIRED login info, BUT, go to SETTINGS>GAME OPTIONS> and set your name and country here. Then SAVE on the main menu to save this name profile. THEN on the Main menu go to CAR PROFILE, set any settings for the car, color, and number here (the name shown here is NOT what is seen online) and then SAVE right in this screen. Now normally, you will have to LOAD from the main menu AND load from this CAR PROFILE screen in order to have your name and car info for network play, so ensure you do this, OR just save a save state after you have loaded both, so when you play, you can load state, and that way you can join a game SUPER fast, rather then loading in both spots then trying to get logged on to play before the next race starts.
 
-* **NBA 2K1, NBA 2k2, NFL 2K1, NFL 2k2, NCAA 2K2,  World Series Baseball 2K2, and Ogga Bogga -**The following games require you to "login" with a username and password combo, make sure each one is 6 characters long, and using the same name and pass combo is recommended to track your scoring. NOTE. YOUR USERNAME AND PASSWORD MUST BE 6 CHARACTERS. ANY LESS WILL NOT BE ACCEPTED.
+* **NBA 2K1, NBA 2k2, NFL 2K1, NFL 2k2, NCAA 2K2,  World Series Baseball 2K2, and Ogga Bogga -** The following games require you to "login" with a username and password combo, make sure each one is 6 characters long, and using the same name and pass combo is recommended to track your scoring. NOTE. YOUR USERNAME AND PASSWORD MUST BE 6 CHARACTERS. ANY LESS WILL NOT BE ACCEPTED.
   *Now in the 2k Games, as long as you use the same username login, it will start to track your scores!* 
 
 * **ChuChu Rocket -** This game asks for a username and password, Verified as small as 3 characters for both, and use the same one to keep score tracking.
 
-* **Dee Dee Planet -**The game servers to not check passwords anymore. So registration is not necessary and any user name/password is accepted
+* **Dee Dee Planet -** The game servers to not check passwords anymore. So registration is not necessary and any user name/password is accepted
 
-* **Planet ring -** Requires a registration, but the unique part here (Verified with a 6 char password) is you need a PRIVACY CODE. I have verified it works by entering 10 letters in to the spot and continuing. I have NOT yet verified if 2 people can use the same random 10 digit code and be logged in at the same time.
+* **Planet ring -** This game requires a registration, but the unique part here (Verified with a 6 char password) is you need a PRIVACY CODE. I have verified it works by entering 10 letters in to the spot and continuing. I have NOT yet verified if 2 people can use the same random 10 digit code and be logged in at the same time.
