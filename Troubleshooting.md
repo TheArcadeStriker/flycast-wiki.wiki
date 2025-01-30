@@ -1,9 +1,16 @@
 # Basic Troubleshooting
-If something goes wrong when trying to run a game, you should follow these basic troubleshooting steps:
+## If something goes wrong when trying to run a game, you should follow these basic troubleshooting steps:
 1. Enable `Advanced > Safe Mode` option
 2. Set `Broadcast` and `Region` according to the game being played
 3. Set `Cable` option to `TV Composite`
 4. Use a real BIOS and uncheck `Advanced > HLE BIOS`
+
+## If something is not Rendering properly:
+1.(Android only) go to settings and advanced, if you have a MALI or ADRENO GPU, then you are most likely out of luck (deff with MALI)
+2. Change API's. Try Vulkan or openGL.
+3. Use Per Pixel sorting (some games require this for shadows and such, or disable shadows/fog to see if you can remove broken shadows or effects if you can not use Per Pixel)
+4. Lower Resolution Settings.
+5. Use Frame Skip
 
 # NAOMI/Atomiswave Troubleshooting
 ## I get an "Cannot load BIOS" error!

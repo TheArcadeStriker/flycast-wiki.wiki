@@ -49,25 +49,30 @@ The following games are in Alpha/Test support, which means they are using very e
 
 ## Guide to get started in each game  (W.I.P)
 
-* First, Go to the Settings page on Flycast, and to the Network tab, and Check the box "DCnet" and that is about it ( if you have issues also make sure you either turn ON or OFF  "ENABLE Unpn" as depending on the router you have this can help or it can hurt. This will be all you should have to do. With DCnet, you can now connect via Cell Network, and open wifi, and with the game play running at its native 33.6k modem speeds you will NOT chew up your mobile data plan if you have a data limit.(For NBA 2K2 online play on Dreamcast at 33.6k modem speeds: Data rate: 33.6 kbps = 4.2 KB/s, Time = 1,073,741,824 seconds or 69.4 hours in order to consume 1 GB of data. The actual time could be longer due to protocol overhead and connection instability typical of dial-up modems.)  I know what you are thinking, but still it is flawless in most cases with buttery smooth play so this is one of hte best and most data savvy ways to play some great games with your friends online.
+* Go to the Settings page on Flycast, and to the Network tab, and Check the box "DCnet". (If you have issues also make sure you either turn ON or OFF "ENABLE Unpn" as depending on the router you have, this can help it or it can hurt. 
+
+* * With DCnet, you can now connect via Cell Network, and open WIFI, and with the game play running at its native 33.6k modem speeds you will NOT chew up your mobile data plan if you have a data limit.
+
+* * *So, online play on Dreamcast at 33.6k modem speeds mean that you use next to **NO** data. Let us do a little math, shall we? ok let us take the data rate; 33.6 kbps = 4.2 KB/s, which over a time of 1,073,741,824 seconds or 69.4 hours will consume 1 GB of data. The actual time could most likely will be longer due to protocol overhead and connection instability typical of dial-up modems and also the fact that most games are not sending data continually at the max speeds.)  I know what you are thinking, but still it is flawless in most cases with buttery smooth play so this is one of the best and most data savvy ways to play some great games with your friends online.*
+
+## Guides for individual games to get going. (W.I.P)
 
 
-* Pod Racer when you hit "Network" scroll 2 times to the left, till you are on "ACCOUNT 1" then once you dial in you MUST MAKE A NEW NAME, and then once that is done, you are able to use that name/pass combo to just login each time after, but this game you actually have to register the name you select, again, 6 digit name and pass please.
+* **Pod Racer -**When you hit "Network" scroll 2 times to the left, till you are on "ACCOUNT 1" then once you dial in you MUST MAKE A NEW NAME, and then once that is done, you are able to use that name/pass combo to just login each time after, but this game you actually have to register the name you select, again, 6 digit name and pass please.
 
-* Quake III > go to OPTIONS from the main menu > Player> and set your name and player here, this is how you will be seen online. make sure you save and load this profile when you boot back in to the game to carry your data with you..
+* **Quake III -**Go to OPTIONS from the main menu > Player> and set your name and player here, this is how you will be seen online. make sure you save and load this profile when you boot back in to the game to carry your data with you..
 
-* Toy Racer will ask you for a Nickname to show you in games, and also asks for a password, for this game ANY password works. Type anything, even  a single letter, will breeze you thru.
+* **Toy Racer -** Will ask you for a Nickname to show you in games, and also asks for a password, for this game ANY password works. Type anything, even  a single letter, will breeze you thru.
 
-* Monaco Grand Prix Online requires you to hit "NEW USER" and register your nick and pass, use 6 chars minimum, then you can use this name after the initial creation to just "Connect" with every time after.
+* **Monaco Grand Prix -** Online requires you to hit "NEW USER" and register your nick and pass, use 6 chars minimum, then you can use this name after the initial creation to just "Connect" with every time after.
 
-* F255 Challenge has no REQUIRED login info, BUT, go to SETTINGS>GAME OPTIONS> and set your name and country here. Then SAVE on the main menu to save this name profile. THEN on the Main menu go to CAR PROFILE, set any settings for the car, color, and number here (the name shown here is NOT what is seen online) and then SAVE right in this screen. Now normally, you will have to LOAD from the main menu AND load from this CAR PROFILE screen in order to have your name and car info for network play, so ensure you do this, OR just save a save state after you have loaded both, so when you play, you can load state, and that way you can join a game SUPER fast, rather then loading in both spots then trying to get logged on to play before the next race starts.
+* **F255 Challenge** Has no REQUIRED login info, BUT, go to SETTINGS>GAME OPTIONS> and set your name and country here. Then SAVE on the main menu to save this name profile. THEN on the Main menu go to CAR PROFILE, set any settings for the car, color, and number here (the name shown here is NOT what is seen online) and then SAVE right in this screen. Now normally, you will have to LOAD from the main menu AND load from this CAR PROFILE screen in order to have your name and car info for network play, so ensure you do this, OR just save a save state after you have loaded both, so when you play, you can load state, and that way you can join a game SUPER fast, rather then loading in both spots then trying to get logged on to play before the next race starts.
 
-* The following games require you to "login" with a username and password combo, make sure each one is 6 characters long, and using the same name and pass combo is recommended to track your scoring. NOTE. YOUR USERNAME AND PASSWORD MUST BE 6 CHARACTERS. ANY LESS WILL NOT BE ACCEPTED.
-NBA 2K1, NBA 2k2, NFL 2K1, NFL 2k2, NCAA 2K2,  World Series Baseball 2K2, and Ogga Bogga,
-  Now in the 2k Games, as long as you use the same username login, it will start to track your scores! 
+* **NBA 2K1, NBA 2k2, NFL 2K1, NFL 2k2, NCAA 2K2,  World Series Baseball 2K2, and Ogga Bogga -**The following games require you to "login" with a username and password combo, make sure each one is 6 characters long, and using the same name and pass combo is recommended to track your scoring. NOTE. YOUR USERNAME AND PASSWORD MUST BE 6 CHARACTERS. ANY LESS WILL NOT BE ACCEPTED.
+  *Now in the 2k Games, as long as you use the same username login, it will start to track your scores!* 
 
-* ChuChu Rocket asks for a username and password, Verified as small as 3 characters for both, and use the same one to keep score tracking.
+* **ChuChu Rocket -** This game asks for a username and password, Verified as small as 3 characters for both, and use the same one to keep score tracking.
 
-* I updated  Dee Dee Planet game servers to not check passwords anymore. So registration is not necessary and any user name/password is accepted
+* **Dee Dee Planet -**The game servers to not check passwords anymore. So registration is not necessary and any user name/password is accepted
 
-* Planet ring Requires a registration, but the unique part here (Verified with a 6 char password) is you need a PRIVACY CODE. I have verified it works by entering 10 letters in to the spot and continuing. have NOT yet verified if 2 people can use the same random 10 digit code and be logged in at the same time.
+* **Planet ring -** Requires a registration, but the unique part here (Verified with a 6 char password) is you need a PRIVACY CODE. I have verified it works by entering 10 letters in to the spot and continuing. I have NOT yet verified if 2 people can use the same random 10 digit code and be logged in at the same time.
