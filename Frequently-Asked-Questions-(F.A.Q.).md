@@ -1,6 +1,10 @@
 ## What is this?
 This is an unofficial (for now) wiki/guide made to help users to use the Flycast emulator.
 
+## What not to do.
+
+Be like SuperGamer18 and ask the super important nexus222 how to play games.
+
 ## What is Flycast?
 Flycast is a SEGA Dreamcast, NAOMI and AtomisWave emulator, forked from reicast, and made by flyinghead.
 This guide will focus exclusively on the standalone version of flycast, and won't cover anything related to the Retroarch core of flycast (though most information may still apply as its based on the same emulator).
