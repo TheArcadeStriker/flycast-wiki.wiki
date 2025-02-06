@@ -18,6 +18,8 @@ Note that any games marked as [Alpha] are supported and playable but with early 
 * ChuChu Rocket
 * Daytona USA **[Alpha]**
 * Dee Dee Planet
+* Golf Shiyou Yo 2
+* Hundred Swords
 * Internet Game Pack
 * Monaco Racing Simulation 2
 * NBA 2K1
