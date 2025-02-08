@@ -4,15 +4,13 @@ Well, Flycast has some built in VMU support. Make sure you enable Show VMU Scree
 
 ## How Do I Use It
 
-* **Setup Guide** 
-* * Wire up a Raspberry Pi Pico for Host Mode*
+* **HardwareSetup Guide** 
+* * Wire up a Raspberry Pi Pico for Host Mode
 * * Only 1 Player is supported for VMU LCD and Rumble at the moment: You can wire up for Player 1-4 (and have up to 4 Controllers connected, but only 1 with VMU LCD / Rumble), or build your setup for Player 1 only
-Pay special attention to Isolation Circuitry and Dreamcast Controller Pinout
-Once the hardware is setup, deploy the latest binary on the Pico (either host-1p.uf2, or host-4p.uf2, depending on your setup)
-Perform a first test: Plugin the microcontroller with at least one controller connected. VMU LCD should show a stylized VMU, and the Rumble pack should vibrate. The LED on the Pico board may be used for quick status - when connected to USB, it should remain on when no button is pressed on any controller and turn off once a button is pressed.
-If this doesn't work:
-Something went wrong in the wiring; you should revisit Host Mode, Isolation Circuitry, and Dreamcast Controller Pinout
-Your Controller, VMU, and/or Rumble pack may be faulty; verify on original hardware
+* * Pay special attention to Isolation Circuitry and Dreamcast Controller Pinout
+* * Once the hardware is setup, deploy the latest binary on the Pico (either host-1p.uf2, or host-4p.uf2, depending on your setup)
+* * **Perform a first test:** Plugin the microcontroller with at least one controller connected. VMU LCD should show a stylized VMU, and the Rumble pack should vibrate. The LED on the Pico board may be used for quick status - when connected to USB, it should remain on when no button is pressed on any controller and turn off once a button is pressed.
+* * * **If this doesn't work:** Something went wrong in the wiring; you should revisit Host Mode, Isolation Circuitry, and Dreamcast Controller Pinout, or your Controller, VMU, and/or Rumble pack may be faulty; verify on original hardware
 Step 2: Software Setup
 Download the latest dev-build of Flycast
 Startup Flycast
