@@ -21,6 +21,9 @@ Well, Flycast has some built in VMU support. Make sure you enable Show VMU Scree
 **You are done! Fire up a game, and enjoy VMU LCD and Rumble support. Make sure to check the Usage Notes
 If this isn't working and you verified Step 1, go to Troubleshooting**
 
+## More Info...?
+
+This is just a brief startup guide. If you want to see more in detail, and get more information, a more detailed guide if you get stuck, and troubleshooting steps to take if you get in trouble. You can also find more on all the current features and whats coming soon, please visit [The DCControllerUSB Git Page](https://github.com/OrangeFox86/DreamcastControllerUsbPico/wiki/DreamcastControllerUsb-plus-Flycast-equals-%E2%9D%A4%EF%B8%8F) as this is a brand new feature, and will be receiving frequent updates for now. 
 
 
 
@@ -33,6 +36,4 @@ If this isn't working and you verified Step 1, go to Troubleshooting**
 
 
 
-In the current dev builds, support for the DreamcastControllerUSB microcontroller has been added, which allows real VMUs and Jump Pack [Rumble] features to be used if a real Dreamcast controller is connected to Flycast through it.
 
-For more information, please [read this guide from the author of the USB Adapter](https://github.com/OrangeFox86/DreamcastControllerUsbPico/wiki/DreamcastControllerUsb-plus-Flycast-equals-%E2%9D%A4%EF%B8%8F) if you are interested. Note that the steps to prepare one are out of the scope of this wiki, so _proceed at your own risk if you know what you're doing_.
