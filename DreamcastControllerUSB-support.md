@@ -1,0 +1,3 @@
+In the current dev builds, support for the DreamcastControllerUSB microcontroller has been added, which allows real VMUs and Jump Pack [Rumble] features to be used if a real Dreamcast controller is connected to Flycast through it.
+
+For more information, please [read this guide from the author of the USB Adapter](https://github.com/OrangeFox86/DreamcastControllerUsbPico/wiki/DreamcastControllerUsb-plus-Flycast-equals-%E2%9D%A4%EF%B8%8F) if you are interested. Note that the steps to prepare one are out of the scope of this wiki, so _proceed at your own risk if you know what you're doing_.
