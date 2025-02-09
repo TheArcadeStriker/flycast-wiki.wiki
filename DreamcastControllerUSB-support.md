@@ -31,7 +31,7 @@ Proceed at your own risk! I am not liable for any damage that may occur due to t
 - If this isn't working and you verified Step 1, go to Troubleshooting
 
 ## Usage Notes
-- VMUs can not be used for actual savegames during emulation; However, VMU binary files can be copied over to/from the VMU
+- VMUs can not be used for actual savegames during emulation **yet** ; However, VMU binary files can be copied over to/from the VMU (there is currently just an extra step to move your save games and mini games from the Flycast VMU file, and drop it in to the Real VMU, and then vice versa. it takes about 10 seconds both ways)
      - When plugged in, the VMU will show up as a removable drive labeled `DC-Memory`
      - Find the *.bin file that you want to overwrite your VMU memory with, rename it to vmu0.bin, and then drag and drop it into the removable drive
         - WARNING: This will entirely overwrite the memory of your VMU. Ensure that you make backups when necessary.
@@ -61,7 +61,7 @@ Proceed at your own risk! I am not liable for any damage that may occur due to t
 
 ## More Info...?
 
-
+This is currently "Piggy Backing" off another idea/implementation, and this is why being opensource is **so important** to having the best emulator we can. Someone does one thing, and someone else comes along and gets ideas and boom, we all get the rewards from that. While this code may very well change around later on, it is being actively developed by Tails and Kosekmi, and  
 
 
 
