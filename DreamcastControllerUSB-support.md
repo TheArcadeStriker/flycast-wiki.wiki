@@ -1,75 +1,83 @@
-# What Is It And Why Do I Care?
+## What is DCNet?
+DCNet is a cloud service dedicated to support select Dreamcast games with online features to be able to play them through Flycast seamlessly without the need of port-forwarding/UPNP configuration.
 
-Well, Flycast has some built in VMU support now, and our wonderful community has taken this and made our lives so much easier and less expensive. Make sure you enable Show VMU Screen in GFX settings of Flycast. This allows you to see the VMU screen right in Flycast, allowing you to use the really cool features most games implemented (Radars, Stats, Health, Minimap Etc) which are really cool, and then utilizing either Elysian VMU or Dream Explorer, you can actually "use" the VMU like it was in your hand to play the mini games from some Dreamcast games right on the your device. This is the best we have had.....until now. With this DreamcastControllerUSB setup you can, for the very first time, use a REAL DC controller, VMU and Rumble pack with Flycast!
+While connecting to Dreamcast Live servers through Flycast requires game-specific port-forward configurations in routers to be able to succesfully play in most if not all games, DCNet lets you play in any of the supported games from any functional internet connection without previous setup as it uses its own servers.
 
-## How Do I Use It
+To use this feature, you just need to head to the Network tab, enable DCNet, and access the game's online mode as you normally would.
 
-DreamcastControllerUsb offers VMU LCD and Rumble support using [Flycast](https://github.com/flyinghead/flycast) on Windows, MacOS and Linux.
+**This feature is currently only available in the latest Flycast dev build**, so you need to download that from the [Flycast builds website](https://flyinghead.github.io/flycast-builds/) and specifically download the build at the top of the **dev** list instead of the **master** list.
 
-![IMG_3281](https://github.com/user-attachments/assets/67826626-f89e-4b31-8cfa-329b92515d48)
+Note that for it to work, the ISP info stored in the emulated Dreamcast flash should be user "flycast1" or "flycast2" with password "password" (these are set by default by Flycast) - if you change these through a web browser, it won't work.
 
-Demo: https://youtu.be/Nj4dRMZ_jB0
+## Currently supported games:
 
-## General Disclaimer
-Proceed at your own risk! I am not liable for any damage that may occur due to the use of any provided schematics, firmware, or any other recommendations made within this project (see [LICENSE.md](https://github.com/OrangeFox86/DreamcastControllerUsbPico/blob/main/LICENSE.md)). There is risk of damage to any attached hardware (ex: USB port, Dreamcast peripheral, or Dreamcast) if circuitry is improperly handled.
+Note that any games marked as [Alpha] are supported and playable but with early code - so expect the possibility of bugs/crashes happening with them.
 
-## Step 1: Hardware Setup
-- Wire up a [Raspberry Pi Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/) for [Host Mode](https://github.com/OrangeFox86/DreamcastControllerUsbPico?tab=readme-ov-file#connecting-the-hardware-for-host-mode)
-- Only 1 Player is supported for VMU LCD and Rumble at the moment: You can wire up for `Player 1-4` (and have up to 4 Controllers connected, but only 1 with VMU LCD / Rumble), or build your setup for `Player 1` only
-- Pay special attention to [Isolation Circuitry](https://github.com/OrangeFox86/DreamcastControllerUsbPico?tab=readme-ov-file#isolation-circuitry) and [Dreamcast Controller Pinout](https://github.com/OrangeFox86/DreamcastControllerUsbPico?tab=readme-ov-file#dreamcast-controller-pinout)
-- Once the hardware is setup, [deploy](https://github.com/OrangeFox86/DreamcastControllerUsbPico?tab=readme-ov-file#loading-the-uf2-binary) the [latest binary](https://github.com/OrangeFox86/DreamcastControllerUsbPico/releases) on the Pico (either `host-1p.uf2`, or `host-4p.uf2`, depending on your setup)
-- Perform a first test: Plugin the microcontroller with at least one controller connected. VMU LCD should show a stylized VMU, and the Rumble pack should vibrate. The LED on the Pico board may be used for quick status - when connected to USB, it should remain on when no button is pressed on any controller and turn off once a button is pressed.
-- If this doesn't work:
-    - Something went wrong in the wiring; you should revisit [Host Mode](https://github.com/OrangeFox86/DreamcastControllerUsbPico?tab=readme-ov-file#connecting-the-hardware-for-host-mode), [Isolation Circuitry](https://github.com/OrangeFox86/DreamcastControllerUsbPico?tab=readme-ov-file#isolation-circuitry), and [Dreamcast Controller Pinout](https://github.com/OrangeFox86/DreamcastControllerUsbPico?tab=readme-ov-file#dreamcast-controller-pinout)
-    - Your Controller, VMU, and/or Rumble pack may be faulty; verify on original hardware
+* 4x4 Evolution
+* Aero Dancing i Jikai Saku Made Matemasen **[Alpha]**
+* ChuChu Rocket
+* Daytona USA **[Alpha]**
+* Dee Dee Planet
+* Golf Shiyou Yo 2
+* Hundred Swords
+* Internet Game Pack
+* Monaco Racing Simulation 2
+* NBA 2K1
+* NBA 2K2
+* NCAA 2K2
+* NFL 2K1
+* NFL 2K2
+* Ooga Booga
+* PBA Bowling 2001
+* Planet Ring
+* POD: Speedzone
+* StarLancer
+* Toy Racer
+* World Series Baseball 2K2
+* Worms World Party
 
-## Step 2: Software Setup
-- Download the latest [dev-build of Flycast](https://flyinghead.github.io/flycast-builds/)
-- Startup Flycast
-- Plugin the microcontroller with at least one controller connected. VMU LCD should show a stylized VMU, and the Rumble pack should vibrate. If not, go back to Step 1
-- You are done! Fire up a game, and enjoy VMU LCD and Rumble support. Make sure to check the Usage Notes
-- If this isn't working and you verified Step 1, go to Troubleshooting
+Additionally, the following games, while can also work without previous setup without the use of DCNet, are also fully compatible with DCNet:
+* F355 Challenge
+* Phantasy Star Online v1 and v2
+* Quake III
+* Mobile Suit Gundam: Federation vs. Zeon [to be fully confirmed]
 
-## Usage Notes
-- VMUs can not be used for actual savegames during emulation **yet** ; However, VMU binary files can be copied over to/from the VMU (there is currently just an extra step to move your save games and mini games from the Flycast VMU file, and drop it in to the Real VMU, and then vice versa. it takes about 10 seconds both ways)
-     - When plugged in, the VMU will show up as a removable drive labeled `DC-Memory`
-     - Find the *.bin file that you want to overwrite your VMU memory with, rename it to vmu0.bin, and then drag and drop it into the removable drive
-        - WARNING: This will entirely overwrite the memory of your VMU. Ensure that you make backups when necessary.
-     - You can now enjoy any VMU game, e.g., Chao Adventure, on the go!
-- Controllers need to be reconnected if devices (e.g., VMU/Rumble pack) are added to the controller
-- Games need to be restarted, or a savestate needs to be loaded, if a Controller is reconnected
+## Guide to get started with DCnet. (W.I.P)
 
-## Troubleshooting
-- Issue 1: VMU LCD and / or Rumble are not working
-    - Make sure to check Step 1 again, and verify hardware functionality
-    - If you are on Linux, try starting Flycast with superuser permissions
-    - While DreamcastControllerUsb is plugged in, check your OS if the USB serial device shows up:
-        - Windows: Open `Device Manager -> Ports`. Note down the `COM*` serial device name of `USB Serial Device` (e.g., `COM3`)
-        - MacOS: Open `Terminal` and input `ls /dev/tty.usbmodem*`. Note down the name of the serial device port (e.g., `/dev/tty.usbmodem1123`)
-        - Linux: Open `Terminal` and input `ls /dev/ttyACM*`. Note down the name of the serial device port (e.g., `/dev/ttyACM0`)
-    - If no serial device shows up:
-        - check Step 1 again, and verify hardware functionality
-    - If exactly one serial device shows up, add the following line to Flycast's `emu.cfg` file in the `[input]` section:
-        - `DreamcastControllerUsbSerialDevice = <YourSerialDevicePortName>`
-    - If more than one serial device shows up:
-        - Check which one has the VID `1209` and the PID `2F07`, and use this one in `emu.cfg` (see previous step), or
-        - try and error all devices
-    - Make sure to relaunch Flycast after every modification of `emu.cfg`
-- Issue 2: Stick/Buttons/Triggers are not working
-    - In Flycast, open `Settings -> Controls`. Click `Map` next to `Dreamcast Controller USB`
-    - Map the missing Stick/Buttons/Triggers
+* Go to the **Settings** page on **Flycast** , and to the **Network** tab, and Check the box **DCnet** . (If you have issues also make sure you either turn ON or OFF **"Enable UPNP"** as depending on the router you have, this can help it or it can hurt. 
 
-## More Info...?
+* * With **DCnet,** you can now connect via Cell Network or open **Wi-fi**.
 
-This is currently "Piggy Backing" off another idea/implementation, and this is why being opensource is **so important** to having the best emulator we can. Someone does one thing, and someone else comes along and gets ideas and boom, we all get the rewards from that. While this code may very well change around later on, it is being actively developed by Tails and Kosekmi, and  
+* * Online play on Dreamcast at **33.6k** modem speeds mean that you use next to **no** data. With a little math we can take the data rate, **33.6 kbps**, make it easier to work with and we get **4.2 KB/s,** which over a time of **1,073,741,824 seconds** or **69.4 hours** will consume **1 GB** of data. 
+
+*The actual time will most likely will be much longer due to protocol overhead, how the game works, connection instability typical of dial-up modems, and also the fact that most games are not sending data continually at the max speeds. Even at these speeds, it is pretty amazing how the gameplay is so smooth.*
+
+## Guides for individual games to get going. (W.I.P)
 
 
+* **Daytona USA -** You must first enter **HOMEPAGE** in the Main Menu to create a Key file, complete with the username/password you want it to be registered with, then save it to the VMU. Once you have that file saved, enter **NET BATTLE**, select the VMU where you have the Key File saved, select the VMU with your game save, select Yes to the two disclaimers afterwards, select flycast1 in the Select Provider screen and wait until it says you're connected.
 
+* Then, you create a handle [or select it if you already have one], select the DCNet_Daytona server, select your lobby of preference and then create/join a team to play at.
 
+* **Pod Racer -** When you hit **"Network"** scroll 2 times to the left until you are on **"ACCOUNT 1"** then once you dial in you MUST MAKE A NEW NAME, and then once that is done, you are able to use that name/pass combo to just login each time after, but this game you actually have to register the name you select, again, 6 digit name and pass please.
 
+* **Quake III -** Go to **OPTIONS** from the **Main Menu > Player** and set your name and player here, this is how you will be seen online. make sure you save and load this profile when you boot back in to the game to carry your data with you.
 
+* **Toy Racer -** Will ask you for a Nickname to show you in games, and also asks for a password, for this game ANY password works. Type anything, even  a single letter, will breeze you thru.
 
+* **Monaco Grand Prix -** Online requires you to hit **"NEW USER"** and register your nick and pass, use 6 chars minimum, then you can use this name after the initial creation to just "Connect" with every time after.
 
+* **F355 Challenge -** Does not require login info to enter **NETWORK PLAY**, but you should first go to **SETTINGS>GAME OPTIONS** and set your name and country here [the countries available depend of the game region]. Then **SAVE** on the main menu to save this name profile. 
 
+* You can also go to **CAR PROFILE** to set any settings for the car, color, and number here (the name shown here is for the car data, not your online name), but don't forget to SAVE on this screen.
 
+* Normally, you will have to LOAD from the main menu and then from the **CAR PROFILE** screen to have your network play name and car, as the game doesn't auto-save or auto-load. You can also create a savestate after having these set-up and then load it anytime you want to head over online.
 
+* **NBA 2K1, NBA 2k2, NFL 2K1, NFL 2k2, NCAA 2K2,  World Series Baseball 2K2, and Ooga Booga -** The following games require you to "login" with a username and password combo, make sure each one is 6 characters long, and using the same name and pass combo is recommended to track your scoring. ***NOTE.** YOUR USERNAME AND PASSWORD MUST BE 6 CHARACTERS. ANY LESS WILL NOT BE ACCEPTED.*
+  *Now in the 2k Games, as long as you use the same username login, it will start to track your scores!* 
+
+* **ChuChu Rocket -** When entering Network for the first time, it will ask you for an username and password. You can set it to whatever, and it will autosave to the VMU. Verified as small as 3 characters for both, you should use the same username/pass combo to keep score tracking.
+
+* **Dee Dee Planet -** The game servers are set to not check passwords, so registration is not necessary and any user name/password is accepted.
+
+* **Planet Ring -** This game requires a registration, but the unique part here (Verified with a 6 char password) is you need a **PRIVACY CODE.** I have verified it works by entering 10 letters in to the spot and continuing. I have NOT yet verified if 2 people can use the same random 10 digit code and be logged in at the same time.
