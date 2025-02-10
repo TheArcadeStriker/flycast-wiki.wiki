@@ -13,29 +13,31 @@ Note that for it to work, the ISP info stored in the emulated Dreamcast flash sh
 
 Note that any games marked as [Alpha] are supported and playable but with early code - so expect the possibility of bugs/crashes happening with them.
 
-* 4x4 Evolution
-* Aero Dancing i Jikai Saku Made Matemasen **[Alpha]**
-* ChuChu Rocket
-* Daytona USA **[Alpha]**
-* Dee Dee Planet
-* Golf Shiyou Yo 2
-* Hundred Swords
-* Internet Game Pack
-* Monaco Racing Simulation 2
-* NBA 2K1
-* NBA 2K2
-* NCAA 2K2
-* NFL 2K1
-* NFL 2K2
-* Ooga Booga
-* PBA Bowling 2001
-* Planet Ring
-* POD: Speedzone
-* StarLancer
-* Toy Racer
-* World Series Baseball 2K2
-* Worms World Party
-
+4x4 Evolution
+ChuChu Rocket
+Dee Dee Planet
+Internet Game Pack
+Monaco Racing Simulation 2
+NBA 2K1
+NBA 2K2
+NCAA 2K2
+NFL 2K1
+NFL 2K2
+Ooga Booga
+PBA Bowling 2001
+Planet Ring
+POD: Speedzone
+StarLancer
+Toy Racer
+World Series Baseball 2K2
+Worms World Party
+Alpha:
+Daytona USA
+Sega Tetris
+Golf Shiyou Yo 2
+Aero Dancing i
+Aero Dancing i Jikai Saku Made Matemasen
+Hundred Swords
 Additionally, the following games, while can also work without previous setup without the use of DCNet, are also fully compatible with DCNet:
 * F355 Challenge
 * Phantasy Star Online v1 and v2
@@ -74,7 +76,7 @@ Additionally, the following games, while can also work without previous setup wi
 * Normally, you will have to LOAD from the main menu and then from the **CAR PROFILE** screen to have your network play name and car, as the game doesn't auto-save or auto-load. You can also create a savestate after having these set-up and then load it anytime you want to head over online.
 
 * **NBA 2K1, NBA 2k2, NFL 2K1, NFL 2k2, NCAA 2K2,  World Series Baseball 2K2, and Ooga Booga -** The following games require you to "login" with a username and password combo, make sure each one is 6 characters long, and using the same name and pass combo is recommended to track your scoring. ***NOTE.** YOUR USERNAME AND PASSWORD MUST BE 6 CHARACTERS. ANY LESS WILL NOT BE ACCEPTED.*
-  *Now in the 2k Games, as long as you use the same username login, it will start to track your scores!* 
+1  *Now in the 2k Games, as long as you use the same username login, it will start to track your scores!* 
 
 * **ChuChu Rocket -** When entering Network for the first time, it will ask you for an username and password. You can set it to whatever, and it will autosave to the VMU. Verified as small as 3 characters for both, you should use the same username/pass combo to keep score tracking.
 
