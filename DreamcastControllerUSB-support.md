@@ -65,13 +65,13 @@ Proceed at your own risk! I am not liable for any damage that may occur due to t
 
 ### Wire Guide For Dummies
 
-* **For Use With Simple Basic Protection method**
+* **For Use With Simple Basic Protection method which is 2 different 100 ohm resistors and where to exactly connect each of the 5 wires from your controller cable**
 * * Pin 1>>> 100 ohm resistor>>Pi pin 14
 * * Pin 2>>>> Pi Pin 39
 * * Pins 3 and 4 >>>>>> Pi Pin 38
 * * Pin 5 >>>> 100 ohm resistor>>>>> Pi Pin 15
 
-* **Pin Guide for controller port**
+* **Pin Guide for controller port looking straight in to the plug on the controller, where the 3 contacts are the top row, and the 2 are the bottom**
 
 * * Pin 1, Top Left
 * * Pin 2 Top Middle
@@ -91,6 +91,14 @@ Proceed at your own risk! I am not liable for any damage that may occur due to t
 
 * You are good to go. Start+Left trigger opens the menu in flycast.
 
+### How to move your Flycast Vmu file with save games or Mini games to Physical VMU (Temporary Until Direct Save Is Implemented)
+* Go to the DATA folder in your Flycast Home Directory (Where Flycast.exe is)
+* Select your VMU file. (it is a .bin with a name like vmu_save_A1.bin, and it is recommended to not use Per Game VMU saves in Flycast when doing this, or you can only move one game back and forth at a time, but same method applies, just the VMU name is the Game ID, Similar to MK-51035_vmu_save_A1.bin)
+* Copy and Paste to make a duplicate file right in this folder.
+* Rename the copy to vmu0.bin
+* Move file to the Removable device the physical VMU is showing up as on your PC, overwriting the one on there ( Make sure you know this will overwrite and delete the file on there)
+* now your VMU has the files that the Flycast VMU had on that VMU file.
+* When your done and want to send the data back to Flycast, just do the last few steps backwards, renaming the file to what it was before you named it vmu0.bin, and you are all set!
 
 ## More Info...?
 
