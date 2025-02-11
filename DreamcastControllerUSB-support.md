@@ -94,12 +94,21 @@ Proceed at your own risk! I am not liable for any damage that may occur due to t
 * You are good to go. Start+Left trigger opens the menu in flycast.
 
 ### How to move your Flycast Vmu file with save games or Mini games to Physical VMU (Temporary Until Direct Save Is Implemented)
+
 * Go to the DATA folder in your Flycast Home Directory (Where Flycast.exe is)
-* Select your VMU file. (it is a .bin with a name like vmu_save_A1.bin, and it is recommended to not use Per Game VMU saves in Flycast when doing this, or you can only move one game back and forth at a time, but same method applies, just the VMU name is the Game ID, Similar to MK-51035_vmu_save_A1.bin)
+
+* Select your VMU file. (it is a .bin with a name like vmu_save_A1.bin, and it is recommended to not use Per Game VMU saves in 
+Flycast when doing this, or you can only move one game back and forth at a time, but same method applies, just the VMU name is 
+the Game ID, Similar to MK-51035_vmu_save_A1.bin)
+
 * Copy and Paste to make a duplicate file right in this folder.
+
 * Rename the copy to vmu0.bin
+
 * Move file to the Removable device the physical VMU is showing up as on your PC, overwriting the one on there ( Make sure you know this will overwrite and delete the file on there)
+
 * now your VMU has the files that the Flycast VMU had on that VMU file.
+
 * When your done and want to send the data back to Flycast, just do the last few steps backwards, renaming the file to what it was before you named it vmu0.bin, and you are all set!
 
 ## More Info...?
