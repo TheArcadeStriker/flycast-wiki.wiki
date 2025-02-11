@@ -61,6 +61,37 @@ Proceed at your own risk! I am not liable for any damage that may occur due to t
     - In Flycast, open `Settings -> Controls`. Click `Map` next to `DreamPort`
     - Map the missing Stick/Buttons/Triggers
 
+## I can not read schematics, can you please dumb it down a bit for me?
+
+### Wire Guide For Dummies
+
+* **For Use With Simple Basic Protection method**
+* * Pin 1>>> 100 ohm resistor>>Pi pin 14
+* * Pin 2>>>> Pi Pin 39
+* * Pins 3 and 4 >>>>>> Pi Pin 38
+* * Pin 5 >>>> 100 ohm resistor>>>>> Pi Pin 15
+
+* **Pin Guide for controller port**
+
+* * Pin 1, Top Left
+* * Pin 2 Top Middle
+* * Pin 3 Top Right
+* * Pin 4 Bottom Left
+* * Pin 5 Bottom right
+
+### Pi Setup For Dummies
+
+* **[CLICK HERE](https://github.com/OrangeFox86/DreamPort/releases)** and ensure you grab the proper release. 1 or 4 player, and pico 1 or pico 2.
+
+* Simply copy and move file to the Pi, which should show up in File browser as a removeable drive.
+
+* Restart Pi
+
+* Verify in windows "USB CONTROLLER" page that you not only see the Dreamcast controller, but you verify inputs from the controller on the Properties tab
+
+* You are good to go. Start+Left trigger opens the menu in flycast.
+
+
 ## More Info...?
 
 This is currently "Piggy Backing" off another idea/implementation, and this is why being opensource is **so important** to having the best emulator we can. Someone does one thing, and someone else comes along and gets ideas and boom, we all get the rewards from that. This feature is actively developed by @Tails86, @kosekmi, and @flyinghead, so stay tuned for more things to come!
