@@ -71,6 +71,8 @@ Proceed at your own risk! I am not liable for any damage that may occur due to t
 * * Pins 3 and 4 >>>>>> Pi Pin 38
 * * Pin 5 >>>> 100 ohm resistor>>>>> Pi Pin 15
 
+**NOTE: DO NOT ALLOW WIRES TO CROSS MULTIPLE PINS. THIS COULD INSTANTLY BURN OUT YOUR PICO. ENSURE THE PINS GET WIRED TO ONLY THE SPECIFIC PINS STATED HERE. TRIPPLE CHECK BEFORE POWERING ON THE PI FOR THE FIRST TIME.
+
 * **Pin Guide for controller port looking straight in to the plug on the controller, where the 3 contacts are the top row, and the 2 are the bottom**
 
 * * Pin 1, Top Left
