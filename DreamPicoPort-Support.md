@@ -11,7 +11,7 @@
 
 # HowTo (Full)
 - For a simplified description, scroll down to the section [HowTo (Simplified)](https://github.com/TheArcadeStriker/flycast-wiki/wiki/DreamPicoPort-Support#howto-simplified)
-- Yet, it is advised to continue here for all nitty-gritty details
+- However, it is advised to continue here
 
 ### Step 1: Hardware Setup
 - Wire up a [Raspberry Pi Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/) or [Raspberry Pi Pico 2](https://www.raspberrypi.com/products/raspberry-pi-pico-2/) for [Host Mode](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#connecting-the-hardware-for-host-mode)
