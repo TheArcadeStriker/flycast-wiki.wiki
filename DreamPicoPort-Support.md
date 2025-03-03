@@ -10,10 +10,10 @@
 [Dreamcast shell for up to 4 Players](https://youtu.be/cNRGM1di1Js)
 
 # HowTo (Full)
-- For a simplified description of the HowTo, scroll down to the section **"HowTo (Simplified)"**
+- For a simplified description, scroll down to the section **[HowTo (Simplified)](https://github.com/TheArcadeStriker/flycast-wiki/wiki/DreamPicoPort-Support#howto-simplified)**
+- For all nitty-gritty details, continue here
 
 ## Step 1: Hardware Setup
-- For all nitty-gritty details, continue here
 - Wire up a [Raspberry Pi Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/) or [Raspberry Pi Pico 2](https://www.raspberrypi.com/products/raspberry-pi-pico-2/) for [Host Mode](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#connecting-the-hardware-for-host-mode)
 - You can wire up for any amount of Controllers - DreamPicoPort and Flycast support up to 4
 - Pay special attention to [Isolation Circuitry](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#isolation-circuitry) and [Dreamcast Controller Pinout](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#dreamcast-controller-pinout)
