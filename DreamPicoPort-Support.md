@@ -7,16 +7,16 @@
 ## Showcases
 [Barebone Setup for 1 Player](https://youtu.be/Nj4dRMZ_jB0)
 
-[Dreamcast shell for up to 4 Players](https://youtu.be/cNRGM1di1Js)
+[Original Dreamcast controller board for up to 4 Players](https://youtu.be/cNRGM1di1Js)
 
 # HowTo (Full)
-- For a simplified description, scroll down to the section **[HowTo (Simplified)](https://github.com/TheArcadeStriker/flycast-wiki/wiki/DreamPicoPort-Support#howto-simplified)**
-- For all nitty-gritty details, continue here
+- For a simplified description, scroll down to the section [HowTo (Simplified)](https://github.com/TheArcadeStriker/flycast-wiki/wiki/DreamPicoPort-Support#howto-simplified)
+- Yet, it is advised to continue here for all nitty-gritty details
 
-## Step 1: Hardware Setup
+### Step 1: Hardware Setup
 - Wire up a [Raspberry Pi Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/) or [Raspberry Pi Pico 2](https://www.raspberrypi.com/products/raspberry-pi-pico-2/) for [Host Mode](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#connecting-the-hardware-for-host-mode)
 - You can wire up for any amount of Controllers - DreamPicoPort and Flycast support up to 4
-- Pay special attention to [Isolation Circuitry](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#isolation-circuitry) and [Dreamcast Controller Pinout](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#dreamcast-controller-pinout)
+- Pay special attention to [Isolation Circuitry](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#isolation-circuitry) (Option 1 is sufficient) and [Dreamcast Controller Pinout](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#dreamcast-controller-pinout)
 - Once the hardware is setup, [deploy](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#loading-the-uf2-binary) the [latest binary](https://github.com/OrangeFox86/DreamPicoPort/releases) on the Pico (either `host-1p.uf2`, `host-2p.uf2`, or `host-4p.uf2`, depending on your setup)
     - If you used a Pico 2 make sure to deploy the binary prepended with `pico2_`
 - Perform a first test: Plugin the microcontroller with at least one controller connected. VMU LCD should show a QR-Code as well as the Player Identifier (A, B, C, or D), and the Rumble pack should vibrate
@@ -24,14 +24,14 @@
     - Something went wrong in the wiring; you should revisit [Host Mode](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#connecting-the-hardware-for-host-mode), [Isolation Circuitry](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#isolation-circuitry), and [Dreamcast Controller Pinout](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#dreamcast-controller-pinout)
     - Your Controller, VMU, and/or Rumble pack may be faulty; verify on original hardware
 
-## Step 2: Software Setup
+### Step 2: Software Setup
 - Download the latest [dev-build of Flycast](https://flyinghead.github.io/flycast-builds/)
 - Startup Flycast
 - Plugin the microcontroller with at least one controller connected. VMU LCD should show a QR-Code as well as the Player Identifier (A, B, C, or D), and the Rumble pack should vibrate. If not, go back to Step 1
 - You are done! Fire up a game, and enjoy VMU LCD and Rumble support. Make sure to check the Usage Notes
 - If this isn't working and you verified Step 1, go to Troubleshooting
 
-## Usage Notes
+### Usage Notes
 - VMUs can not be used for actual savegames during emulation **yet**; However, VMU binary files can be copied over to/from the VMU
     - This is is currently an extra step to move your save games and mini games from the Flycast VMU file, drop it in to the Real VMU, and vice versa. It takes about 10 seconds both ways
         - When plugged in, the VMU will show up as a removable drive labeled `DC-Memory`
@@ -41,7 +41,7 @@
 - The microcontroller needs to be reconnected if devices (e.g., VMU/Rumble pack) are added to a controller
 - Games need to be restarted, or a savestate needs to be loaded, if a Controller is reconnected
 
-## Troubleshooting
+### Troubleshooting
 - Issue 1: VMU LCD and / or Rumble are not working
     - Make sure to check Step 1 again, and verify hardware functionality
     - If you are on Linux, try starting Flycast with superuser permissions
