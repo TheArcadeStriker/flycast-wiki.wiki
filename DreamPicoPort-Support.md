@@ -1,30 +1,25 @@
 # What Is It And Why Do I Care?
 
-Flycast has built in VMU support, and our wonderful community has taken this and made our lives so much easier and less expensive. Make sure you enable Show VMU Screen in GFX settings of Flycast. This allows you to see the VMU screen right in Flycast, benefiting from the really cool features most games implemented (Radars, Stats, Health, Minimap Etc). Using either Elysian VMU or Dream Explorer, you can actually "use" the VMU like it was in your hand to play the mini games from some Dreamcast games right on your device. This is the best we have had..... until now. For the first time, you can now use a REAL DC controller, VMU, and Rumble pack with [Flycast](https://github.com/flyinghead/flycast)!
-
-## How Do I Use It?
-
-[DreamPicoPort](https://github.com/OrangeFox86/DreamPicoPort) offers VMU LCD and Rumble support using [Flycast](https://github.com/flyinghead/flycast) on Windows, MacOS and Linux.
+[DreamPicoPort](https://github.com/OrangeFox86/DreamPicoPort) offers VMU LCD and Rumble support using [Flycast](https://github.com/flyinghead/flycast) on Windows, MacOS and Linux. This feature is actively developed by @Tails86, @kosekmi, and @flyinghead, so stay tuned for more things to come!
 
 ![IMG_3281](https://github.com/user-attachments/assets/67826626-f89e-4b31-8cfa-329b92515d48)
 
-Demo #1: https://youtu.be/Nj4dRMZ_jB0
+## Showcases
+[Barebone Setup for 1 Player](https://youtu.be/Nj4dRMZ_jB0)
 
-Demo #2: https://youtu.be/cNRGM1di1Js
+[Dreamcast shell for up to 4 Players](https://youtu.be/cNRGM1di1Js)
 
-
-## General Disclaimer
-Proceed at your own risk! I am not liable for any damage that may occur due to the use of any provided schematics, firmware, or any other recommendations made within this project (see [LICENSE.md](https://github.com/OrangeFox86/DreamPicoPort/blob/main/LICENSE.md)). There is risk of damage to any attached hardware (ex: USB port, Dreamcast peripheral, or Dreamcast) if circuitry is improperly handled.
+# HowTo (Full)
+- For a simplified description of the HowTo, scroll down to the section **"HowTo (Simplified)"**
 
 ## Step 1: Hardware Setup
-- For a simplified description of the Hardware Setup, scroll down to the section **"I can not read schematics, can you please dumb it down a bit for me?"**
 - For all nitty-gritty details, continue here
 - Wire up a [Raspberry Pi Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/) or [Raspberry Pi Pico 2](https://www.raspberrypi.com/products/raspberry-pi-pico-2/) for [Host Mode](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#connecting-the-hardware-for-host-mode)
 - You can wire up for any amount of Controllers - DreamPicoPort and Flycast support up to 4
 - Pay special attention to [Isolation Circuitry](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#isolation-circuitry) and [Dreamcast Controller Pinout](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#dreamcast-controller-pinout)
 - Once the hardware is setup, [deploy](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#loading-the-uf2-binary) the [latest binary](https://github.com/OrangeFox86/DreamPicoPort/releases) on the Pico (either `host-1p.uf2`, `host-2p.uf2`, or `host-4p.uf2`, depending on your setup)
     - If you used a Pico 2 make sure to deploy the binary prepended with `pico2_`
-- Perform a first test: Plugin the microcontroller with at least one controller connected. VMU LCD should show a QR-Code as well as the Player Number (A, B, C, or D), and the Rumble pack should vibrate
+- Perform a first test: Plugin the microcontroller with at least one controller connected. VMU LCD should show a QR-Code as well as the Player Identifier (A, B, C, or D), and the Rumble pack should vibrate
 - If this doesn't work:
     - Something went wrong in the wiring; you should revisit [Host Mode](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#connecting-the-hardware-for-host-mode), [Isolation Circuitry](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#isolation-circuitry), and [Dreamcast Controller Pinout](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#dreamcast-controller-pinout)
     - Your Controller, VMU, and/or Rumble pack may be faulty; verify on original hardware
@@ -32,7 +27,7 @@ Proceed at your own risk! I am not liable for any damage that may occur due to t
 ## Step 2: Software Setup
 - Download the latest [dev-build of Flycast](https://flyinghead.github.io/flycast-builds/)
 - Startup Flycast
-- Plugin the microcontroller with at least one controller connected. VMU LCD should show a QR-Code as well as the Player Number (A, B, C, or D), and the Rumble pack should vibrate. If not, go back to Step 1
+- Plugin the microcontroller with at least one controller connected. VMU LCD should show a QR-Code as well as the Player Identifier (A, B, C, or D), and the Rumble pack should vibrate. If not, go back to Step 1
 - You are done! Fire up a game, and enjoy VMU LCD and Rumble support. Make sure to check the Usage Notes
 - If this isn't working and you verified Step 1, go to Troubleshooting
 
@@ -41,7 +36,7 @@ Proceed at your own risk! I am not liable for any damage that may occur due to t
     - This is is currently an extra step to move your save games and mini games from the Flycast VMU file, drop it in to the Real VMU, and vice versa. It takes about 10 seconds both ways
         - When plugged in, the VMU will show up as a removable drive labeled `DC-Memory`
         - Find the *.bin file that you want to overwrite your VMU memory with, rename it to vmu0.bin, and then drag and drop it into the removable drive
-            - WARNING: This will entirely overwrite the memory of your VMU. Ensure that you make backups when necessary.
+            - WARNING: This will entirely overwrite the memory of your VMU. Ensure that you make backups when necessary
      - You can now enjoy any VMU game, e.g., Chao Adventure, on the go!
 - The microcontroller needs to be reconnected if devices (e.g., VMU/Rumble pack) are added to a controller
 - Games need to be restarted, or a savestate needs to be loaded, if a Controller is reconnected
@@ -66,7 +61,8 @@ Proceed at your own risk! I am not liable for any damage that may occur due to t
     - In Flycast, open `Settings -> Controls`. Click `Map` next to `DreamPicoPort`
     - Map the missing Stick/Buttons/Triggers
 
-## I can not read schematics, can you please dumb it down a bit for me?
+
+# HowTo (Simplified)
 
 ### Wire Guide For Dummies
 
@@ -115,7 +111,3 @@ the Game ID, Similar to MK-51035_vmu_save_A1.bin)
 * now your VMU has the files that the Flycast VMU had on that VMU file.
 
 * When your done and want to send the data back to Flycast, just do the last few steps backwards, renaming the file to what it was before you named it vmu0.bin, and you are all set!
-
-## More Info...?
-
-This is currently "Piggy Backing" off another idea/implementation, and this is why being OpenSource is **so important** to having the best emulator we can. Someone does one thing, and someone else comes along and gets ideas and boom, we all get the rewards from that. This feature is actively developed by @Tails86, @kosekmi, and @flyinghead, so stay tuned for more things to come!
