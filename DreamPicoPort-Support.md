@@ -23,7 +23,7 @@ Proceed at your own risk! None of the authors are liable for any damage that may
 - Pay special attention to [Isolation Circuitry](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#isolation-circuitry) (Option 1 is sufficient) and [Dreamcast Controller Pinout](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#dreamcast-controller-pinout)
 - Once the hardware is setup, [deploy](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#loading-the-uf2-binary) the [latest binary](https://github.com/OrangeFox86/DreamPicoPort/releases) on the Pico (either `host-1p.uf2`, `host-2p.uf2`, or `host-4p.uf2`, depending on your setup)
     - If you used a Pico 2 make sure to deploy the binary prepended with `pico2_`
-- Perform a first test: Plugin the microcontroller with at least one controller connected. VMU LCD should show a QR-Code as well as the Player Identifier (A, B, C, or D), and the Rumble pack should vibrate
+- Perform a first test: Plugin the microcontroller with at least one controller connected. VMU LCD should show a QR-Code as well as the Player Identifier (A, B, C, or D)
 - If this doesn't work:
     - Something went wrong in the wiring; you should revisit [Host Mode](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#connecting-the-hardware-for-host-mode), [Isolation Circuitry](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#isolation-circuitry), and [Dreamcast Controller Pinout](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#dreamcast-controller-pinout)
     - Your Controller, VMU, and/or Rumble pack may be faulty; verify on original hardware
@@ -31,7 +31,7 @@ Proceed at your own risk! None of the authors are liable for any damage that may
 ### Step 2: Software Setup
 - Download the latest [dev-build of Flycast](https://flyinghead.github.io/flycast-builds/)
 - Startup Flycast
-- Plugin the microcontroller with at least one controller connected. VMU LCD should show a QR-Code as well as the Player Identifier (A, B, C, or D), and the Rumble pack should vibrate. If not, go back to Step 1
+- Plugin the microcontroller with at least one controller connected. VMU LCD should show a QR-Code as well as the Player Identifier (A, B, C, or D). If not, go back to Step 1
 - You are done! Fire up a game, and enjoy VMU LCD and Rumble support. Make sure to check the Usage Notes
 - If this isn't working and you verified Step 1, go to Troubleshooting
 
