@@ -7,7 +7,7 @@
     * [Verifying your BIOS and Arcade ROMs](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Verifying-your-BIOS-and-Arcade-ROMs)
   * [Useful resources for NAOMI and Atomiswave games](https://github.com/TheArcadeStriker/flycast-wiki/wiki/Useful-resources-for-NAOMI-&-Atomiswave)
   * [DCNet - Play DC games online without Port-Forwarding required](https://github.com/TheArcadeStriker/flycast-wiki/wiki/DCNet)
-  * DreamPicoPort
+  * [DreamPicoPort](https://github.com/TheArcadeStriker/flycast-wiki/wiki/DreamPicoPort)
     * [HowTo: DreamPicoPort + Flycast](https://github.com/TheArcadeStriker/flycast-wiki/wiki/DreamPicoPort-Support)
     * [HowTo: DreamPicoPort with original Dreamcast Controller Board](https://github.com/TheArcadeStriker/flycast-wiki/wiki/DreamPicoPort-with-original-Dreamcast-Controller-Board)
 
