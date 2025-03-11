@@ -11,34 +11,39 @@ Note that for it to work, the ISP info stored in the emulated Dreamcast flash sh
 
 ## Currently supported games:
 
-Note that any games marked as [Alpha] are supported and playable but with early code - so expect the possibility of bugs/crashes happening with them.
+Note that any games marked as [Alpha] or [Beta] are supported and playable but with early code - so expect the possibility of bugs/crashes happening with them.
 
-4x4 Evolution
-ChuChu Rocket
-Dee Dee Planet
-Internet Game Pack
-Monaco Racing Simulation 2
-NBA 2K1
-NBA 2K2
-NCAA 2K2
-NFL 2K1
-NFL 2K2
-Ooga Booga
-PBA Bowling 2001
-Planet Ring
-POD: Speedzone
-StarLancer
-Toy Racer
-World Series Baseball 2K2
-Worms World Party
+* 4x4 Evolution
+* ChuChu Rocket
+* Dee Dee Planet
+* Internet Game Pack
+* Monaco Racing Simulation 2
+* NBA 2K1
+* NBA 2K2
+* NCAA 2K2
+* NFL 2K1
+* NFL 2K2
+* Ooga Booga
+* PBA Bowling 2001
+* Planet Ring
+* POD: Speedzone
+* StarLancer
+* Toy Racer
+* World Series Baseball 2K2
+* Worms World Party
+
+Beta:
+* Daytona USA
+* Sega Tetris
+* Golf Shiyou Yo 2
+* Aero Dancing i
+* Aero Dancing i Jikai Saku Made Matemasen
+* Hundred Swords
+
 Alpha:
-Daytona USA
-Sega Tetris
-Golf Shiyou Yo 2
-Aero Dancing i
-Aero Dancing i Jikai Saku Made Matemasen
-Hundred Swords
-Additionally, the following games, while can also work without previous setup without the use of DCNet, are also fully compatible with DCNet:
+* Speed Devils Online
+
+Additionally, the following games, while not using DCNet game servers, are also fully compatible with DCNet:
 * F355 Challenge
 * Phantasy Star Online v1 and v2
 * Quake III
