@@ -21,8 +21,8 @@ Proceed at your own risk! None of the authors are liable for any damage that may
 - As for GND and +5V, you can use any one of the pins. I decided to use those which have a Pico Pin No. assigned in the scheme
 - Make sure that the SDCKA/B Pins of A,B,C,D are wired from the breakout board to the Pi Pico using a resistor of ~50ohms - you need 8 resistors in total
 
-<img width="600" alt="Screenshot 2025-03-07 at 10 25 50" src="https://github.com/user-attachments/assets/f2b6b1fa-450f-4fbc-bdd5-933e0f0da360" />
-<img width="400" alt="Screenshot 2025-03-07 at 10 25 50" src="https://github.com/user-attachments/assets/40ef213f-305f-4691-ba41-c65c733ce1ea" />
+<img width="500" alt="Screenshot 2025-03-24 at 18 01 26" src="https://github.com/user-attachments/assets/ea90bcc3-27f0-495e-84e5-02ee6b05704d" />
+<img width="300" alt="Screenshot 2025-03-07 at 10 25 50" src="https://github.com/user-attachments/assets/40ef213f-305f-4691-ba41-c65c733ce1ea" />
 
 - Once the hardware is setup, [deploy](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#loading-the-uf2-binary) the [latest binary](https://github.com/OrangeFox86/DreamPicoPort/releases) on the Pico (i.e., `host-4p.uf2`)
     - If you used a Pico 2 make sure to deploy the binary prepended with `pico2_`
