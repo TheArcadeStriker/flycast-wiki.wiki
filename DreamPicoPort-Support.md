@@ -1,6 +1,6 @@
 # What Is It And Why Do I Care?
 
-[DreamPicoPort](https://github.com/OrangeFox86/DreamPicoPort) offers VMU LCD and Rumble support using [Flycast](https://github.com/flyinghead/flycast) on Windows, MacOS and Linux. This feature is actively developed by @Tails86, @kosekmi, and @flyinghead, so stay tuned for more things to come!
+[DreamPicoPort](https://github.com/OrangeFox86/DreamPicoPort) offers VMU and Rumble support using [Flycast](https://github.com/flyinghead/flycast) on Windows, MacOS and Linux. You can even use your VMU as a memory card in Flycast!
 
 ![IMG_3281](https://github.com/user-attachments/assets/67826626-f89e-4b31-8cfa-329b92515d48)
 
@@ -29,24 +29,16 @@ Proceed at your own risk! None of the authors are liable for any damage that may
     - Your Controller, VMU, and/or Rumble pack may be faulty; verify on original hardware
 
 ### Step 2: Software Setup
-- Download the latest [master-build of Flycast](https://flyinghead.github.io/flycast-builds/)
+- Download the latest [dev-build of Flycast](https://flyinghead.github.io/flycast-builds/)
 - Startup Flycast
 - Plugin the microcontroller with at least one controller connected. VMU LCD should show a QR-Code as well as the Player Identifier (A, B, C, or D). If not, go back to Step 1
-- You are done! Fire up a game, and enjoy VMU LCD and Rumble support. Make sure to check the Usage Notes
+- If you want to use your VMU as a memory card in Flycast, make sure to enable the `Use Physical VMU Memory` checkbox in `Settings -> Controls`
+- You are done! Fire up a game, and enjoy VMU and Rumble support
 - If this isn't working and you verified Step 1, go to Troubleshooting
 
-### Usage Notes
-- VMUs can not be used for actual savegames during emulation **yet**; However, VMU binary files can be copied over to/from the VMU
-    - This is is currently an extra step to move your save games and mini games from the Flycast VMU file, drop it in to the Real VMU, and vice versa. It takes about 10 seconds both ways
-        - When plugged in, the VMU will show up as a removable drive labeled `DC-Memory`
-        - Find the *.bin file that you want to overwrite your VMU memory with, rename it to vmu0.bin, and then drag and drop it into the removable drive
-            - WARNING: This will entirely overwrite the memory of your VMU. Ensure that you make backups when necessary
-     - You can now enjoy any VMU game, e.g., Chao Adventure, on the go!
-- The microcontroller needs to be reconnected if devices (e.g., VMU/Rumble pack) are added to a controller
-- Games need to be restarted, or a savestate needs to be loaded, if a Controller is reconnected
 
 ### Troubleshooting
-- Issue 1: VMU LCD and / or Rumble are not working
+- Issue 1: VMU and / or Rumble are not working
     - Make sure to check Step 1 again, and verify hardware functionality
     - If you are on Linux, try starting Flycast with superuser permissions
     - While DreamPicoPort is plugged in, check your OS if the USB serial device shows up:
@@ -80,7 +72,7 @@ Proceed at your own risk! None of the authors are liable for any damage that may
 
 * **Pin Guide for controller port looking straight in to the plug on the controller, where the 3 contacts are the top row, and the 2 are the bottom**
 
-* * Pin 1, Top Left
+* * Pin 1 Top Left
 * * Pin 2 Top Middle
 * * Pin 3 Top Right
 * * Pin 4 Bottom Left
@@ -90,28 +82,8 @@ Proceed at your own risk! None of the authors are liable for any damage that may
 
 * **[CLICK HERE](https://github.com/OrangeFox86/DreamPicoPort/releases)** and ensure you grab the proper release. 1, 2, or 4 players, and pico 1 or pico 2.
 
-* Simply copy and move file to the Pi, which should show up in File browser as a removeable drive.
-
-* Restart Pi
+* Simply copy and move file to the Pi, which should show up in File browser as a removeable drive
 
 * Verify in windows "USB CONTROLLER" page that you not only see the Dreamcast controller, but you verify inputs from the controller on the Properties tab
 
-* You are good to go. Start+Left trigger opens the menu in flycast.
-
-### How to move your Flycast Vmu file with save games or Mini games to Physical VMU (Temporary Until Direct Save Is Implemented)
-
-* Go to the DATA folder in your Flycast Home Directory (Where Flycast.exe is)
-
-* Select your VMU file. (it is a .bin with a name like vmu_save_A1.bin, and it is recommended to not use Per Game VMU saves in 
-Flycast when doing this, or you can only move one game back and forth at a time, but same method applies, just the VMU name is 
-the Game ID, Similar to MK-51035_vmu_save_A1.bin)
-
-* Copy and Paste to make a duplicate file right in this folder.
-
-* Rename the copy to vmu0.bin
-
-* Move file to the Removable device the physical VMU is showing up as on your PC, overwriting the one on there ( Make sure you know this will overwrite and delete the file on there)
-
-* now your VMU has the files that the Flycast VMU had on that VMU file.
-
-* When your done and want to send the data back to Flycast, just do the last few steps backwards, renaming the file to what it was before you named it vmu0.bin, and you are all set!
+* You are good to go. Start+Right+Left trigger opens the menu in Flycast

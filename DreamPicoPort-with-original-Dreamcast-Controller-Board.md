@@ -18,8 +18,7 @@ Proceed at your own risk! None of the authors are liable for any damage that may
 ### Step 1: Hardware Setup
 - Wire up a [Raspberry Pi Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/) or [Raspberry Pi Pico 2](https://www.raspberrypi.com/products/raspberry-pi-pico-2/) according to the scheme below
 - Make sure that you take the pin numbers from the 0.5mm side, despite the ribbon cable being connected to the 1mm side
-- As for GND and +5V, you can use any one of the pins. I decided to use those which have a Pico Pin No assigned in the scheme
-- I couldn't figure out what 19 is used for - please get back to me if you do
+- As for GND and +5V, you can use any one of the pins. I decided to use those which have a Pico Pin No. assigned in the scheme
 - Make sure that the SDCKA/B Pins of A,B,C,D are wired from the breakout board to the Pi Pico using a resistor of ~50ohms - you need 8 resistors in total
 
 <img width="600" alt="Screenshot 2025-03-07 at 10 25 50" src="https://github.com/user-attachments/assets/f2b6b1fa-450f-4fbc-bdd5-933e0f0da360" />
@@ -35,9 +34,6 @@ Proceed at your own risk! None of the authors are liable for any damage that may
 
 ### Step 2: Software Setup
 - [Described here](https://github.com/TheArcadeStriker/flycast-wiki/wiki/DreamPicoPort-Support#step-2-software-setup)
-
-### Usage Notes
-- [Described here](https://github.com/TheArcadeStriker/flycast-wiki/wiki/DreamPicoPort-Support#usage-notes)
 
 ### Troubleshooting
 - [Described here](https://github.com/TheArcadeStriker/flycast-wiki/wiki/DreamPicoPort-Support#troubleshooting)
