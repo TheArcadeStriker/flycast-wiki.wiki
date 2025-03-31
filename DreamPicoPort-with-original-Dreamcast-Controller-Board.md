@@ -24,13 +24,12 @@ Proceed at your own risk! None of the authors are liable for any damage that may
 <img width="500" alt="Screenshot 2025-03-24 at 18 01 26" src="https://github.com/user-attachments/assets/ea90bcc3-27f0-495e-84e5-02ee6b05704d" />
 <img width="300" alt="Screenshot 2025-03-07 at 10 25 50" src="https://github.com/user-attachments/assets/40ef213f-305f-4691-ba41-c65c733ce1ea" />
 
-- Once the hardware is setup, [deploy](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#loading-the-uf2-binary) the [latest binary](https://github.com/OrangeFox86/DreamPicoPort/releases) on the Pico (i.e., `host-4p.uf2`)
-    - If you used a Pico 2 make sure to deploy the binary prepended with `pico2_`
+- Once the hardware is setup, deploy the [appropriate binary](https://github.com/OrangeFox86/DreamPicoPort/wiki/Installation-Guide#selecting-the-appropriate-binary)
 - Perform a first test: Plugin the microcontroller with at least one controller connected. VMU LCD should show a QR-Code as well as the Player Identifier (A, B, C, or D)
 - If this doesn't work:
     - Something went wrong in the wiring; you should revisit the scheme above
     - Your Controller or VMU may be faulty; verify on original hardware
-- Make sure to checkout the [DreamPicoPort README](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#dreampicoport-formally-dreamcastcontrollerusbpico) if you run into any trouble
+- Make sure to checkout the [DreamPicoPort Installation Guide](https://github.com/OrangeFox86/DreamPicoPort/wiki/Installation-Guide) if you run into any trouble
 
 ### Step 2: Software Setup
 - [Described here](https://github.com/TheArcadeStriker/flycast-wiki/wiki/DreamPicoPort-Support#step-2-software-setup)

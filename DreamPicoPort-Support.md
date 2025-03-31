@@ -18,14 +18,13 @@ Proceed at your own risk! None of the authors are liable for any damage that may
 - However, it is advised to continue here
 
 ### Step 1: Hardware Setup
-- Wire up a [Raspberry Pi Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/) or [Raspberry Pi Pico 2](https://www.raspberrypi.com/products/raspberry-pi-pico-2/) for [Host Mode](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#connecting-the-hardware-for-host-mode)
+- Wire up a [Raspberry Pi Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/) or [Raspberry Pi Pico 2](https://www.raspberrypi.com/products/raspberry-pi-pico-2/) for [Host Mode](https://github.com/OrangeFox86/DreamPicoPort/wiki/Installation-Guide#for-host-mode)
 - You can wire up for any amount of Controllers - DreamPicoPort and Flycast support up to 4
-- Pay special attention to [Isolation Circuitry](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#isolation-circuitry) (Option 1 is sufficient) and [Dreamcast Controller Pinout](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#dreamcast-controller-pinout)
-- Once the hardware is setup, [deploy](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#loading-the-uf2-binary) the [latest binary](https://github.com/OrangeFox86/DreamPicoPort/releases) on the Pico (either `host-1p.uf2`, `host-2p.uf2`, or `host-4p.uf2`, depending on your setup)
-    - If you used a Pico 2 make sure to deploy the binary prepended with `pico2_`
+- Pay special attention to [Socket Reference](https://github.com/OrangeFox86/DreamPicoPort/wiki/Installation-Guide#socket-reference) and [Configuration](https://github.com/OrangeFox86/DreamPicoPort/wiki/Installation-Guide#simple-configuration)
+- Once the hardware is setup, deploy the [appropriate binary](https://github.com/OrangeFox86/DreamPicoPort/wiki/Installation-Guide#selecting-the-appropriate-binary)
 - Perform a first test: Plugin the microcontroller with at least one controller connected. VMU LCD should show a QR-Code as well as the Player Identifier (A, B, C, or D)
 - If this doesn't work:
-    - Something went wrong in the wiring; you should revisit [Host Mode](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#connecting-the-hardware-for-host-mode), [Isolation Circuitry](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#isolation-circuitry), and [Dreamcast Controller Pinout](https://github.com/OrangeFox86/DreamPicoPort?tab=readme-ov-file#dreamcast-controller-pinout)
+    - Something went wrong in the wiring; you should revisit [Host Mode](https://github.com/OrangeFox86/DreamPicoPort/wiki/Installation-Guide#for-host-mode), [Socket Reference](https://github.com/OrangeFox86/DreamPicoPort/wiki/Installation-Guide#socket-reference) and [Configuration](https://github.com/OrangeFox86/DreamPicoPort/wiki/Installation-Guide#simple-configuration)
     - Your Controller, VMU, and/or Rumble pack may be faulty; verify on original hardware
 
 ### Step 2: Software Setup
@@ -35,6 +34,7 @@ Proceed at your own risk! None of the authors are liable for any damage that may
 - If you want to use your VMU as a memory card in Flycast, make sure to enable the `Use Physical VMU Memory` checkbox in `Settings -> Controls`
 - You are done! Fire up a game, and enjoy VMU and Rumble support
 - If this isn't working and you verified Step 1, go to Troubleshooting
+- In game, hit `Start + Right Trigger + Left Trigger` at the same time to open the Flycast menu
 
 
 ### Troubleshooting
@@ -80,10 +80,10 @@ Proceed at your own risk! None of the authors are liable for any damage that may
 
 ### Pi Setup For Dummies
 
-* **[CLICK HERE](https://github.com/OrangeFox86/DreamPicoPort/releases)** and ensure you grab the proper release. 1, 2, or 4 players, and pico 1 or pico 2.
+* **[CLICK HERE](https://github.com/OrangeFox86/DreamPicoPort/wiki/Installation-Guide#selecting-the-appropriate-binary)** and ensure you grab the proper release. 1, 2, or 4 players, and pico 1, pico 2, or RP2040-Zero
 
 * Simply copy and move file to the Pi, which should show up in File browser as a removeable drive
 
 * Verify in windows "USB CONTROLLER" page that you not only see the Dreamcast controller, but you verify inputs from the controller on the Properties tab
 
-* You are good to go. Start+Right+Left trigger opens the menu in Flycast
+* You are good to go. In game, hit `Start + Right Trigger + Left Trigger` at the same time to open the Flycast menu
