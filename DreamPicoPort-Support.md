@@ -28,7 +28,7 @@ Proceed at your own risk! None of the authors are liable for any damage that may
     - Your Controller, VMU, and/or Rumble pack may be faulty; verify on original hardware
 
 ### Step 2: Software Setup
-- Download the latest [dev-build of Flycast](https://flyinghead.github.io/flycast-builds/)
+- Download the latest [build of Flycast](https://flyinghead.github.io/flycast-builds/). Make sure your version is at least 2.5
 - Startup Flycast
 - Plugin the microcontroller with at least one controller connected. VMU LCD should show a QR-Code as well as the Player Identifier (A, B, C, or D). If not, go back to Step 1
 - If you want to use your VMU as a memory card in Flycast, make sure to enable the `Use Physical VMU Memory` checkbox in `Settings -> Controls`
