@@ -40,7 +40,7 @@ Proceed at your own risk! None of the authors are liable for any damage that may
 ### Troubleshooting
 - Issue 1: VMU and / or Rumble are not working
     - Make sure to check Step 1 again, and verify hardware functionality
-    - If you are on Linux, try starting Flycast with superuser permissions
+    - If you are on Linux, add your user to the group that the serial port is linked to: `sudo gpasswd --add ${USER} $(find /dev/ttyACM0 -printf %g)` where `/dev/ttyACM0` is the name of the serial port DreamPicoPort is connected to (see below)
     - While DreamPicoPort is plugged in, check your OS if the USB serial device shows up:
         - Windows: Open `Device Manager -> Ports`. Note down the `COM*` serial device name of `USB Serial Device` (e.g., `COM3`)
         - MacOS: Open `Terminal` and input `ls /dev/tty.usbmodem*`. Note down the name of the serial device port (e.g., `/dev/tty.usbmodem1123`)
