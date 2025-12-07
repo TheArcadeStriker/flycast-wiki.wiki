@@ -34,7 +34,7 @@ Proceed at your own risk! None of the authors are liable for any damage that may
 - If you want to use your VMU as a memory card in Flycast, make sure to enable the `Use Physical VMU Memory` checkbox in `Settings -> Controls`
 - You are done! Fire up a game, and enjoy VMU and Rumble support
 - If this isn't working and you verified Step 1, go to Troubleshooting
-- In game, hit `Start + Right Trigger + Left Trigger` at the same time to open the Flycast menu
+- In game, press `Start + Right Trigger + Left Trigger` at the same time to open the Flycast menu
 
 
 ### Troubleshooting
@@ -42,7 +42,7 @@ Proceed at your own risk! None of the authors are liable for any damage that may
     - Make sure to check Step 1 again, and verify hardware functionality
     - Ensure DreamPicoPort is connected and desired controllers are plugged in before launching flycast (hot swap of hardware is currently not supported)
     - Make sure only 1 instance of flycast is running
-    - In flycast, ensure the `Dreamcast Devices` under the `Controls` tab in settings match the controllers plugged into the DreamPicoPort
+    - In flycast settings, ensure the `Dreamcast Devices` under the `Controls` tab match the controllers plugged into the DreamPicoPort
     - If you are using firmware version 1.2.1 or later and using executable from flycast master or dev:
         - On Linux, ensure that you have a udev rule setup for the device by executing:
             - `sudo echo 'SUBSYSTEM=="usb", ATTRS{idVendor}=="1209", ATTRS{idProduct}=="2f07", MODE="0666"' > /etc/udev/rules.d/99-dreampicoport.rules`
@@ -100,4 +100,4 @@ Proceed at your own risk! None of the authors are liable for any damage that may
 
 * Verify in windows "USB CONTROLLER" page that you not only see the Dreamcast controller, but you verify inputs from the controller on the Properties tab
 
-* You are good to go. In game, hit `Start + Right Trigger + Left Trigger` at the same time to open the Flycast menu
+* You are good to go. In game, press `Start + Right Trigger + Left Trigger` at the same time to open the Flycast menu
