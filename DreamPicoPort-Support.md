@@ -62,6 +62,7 @@ Proceed at your own risk! None of the authors are liable for any damage that may
     - Clean contacts of the Dreamcast controller connector, expansion slots, and connection of jump pack
         - Ideally, contact cleaner should be used, but rubbing alcohol may work as well
         - Ensure all connections are completely dry before reapplying power
+    - Use VBUS instead of VSYS to power the controllers
 
 
 # HowTo (Simplified)
