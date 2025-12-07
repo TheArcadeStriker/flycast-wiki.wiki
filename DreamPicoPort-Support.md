@@ -56,7 +56,7 @@ Proceed at your own risk! None of the authors are liable for any damage that may
 - Issue 2: Stick/Buttons/Triggers are not working
     - In Flycast, open `Settings -> Controls`. Click `Map` next to `DreamPicoPort`
     - Map the missing Stick/Buttons/Triggers
-- Issue 3: Rumble activation causes controller/DreamPicoPort to reset
+- Issue 3: Rumble doesn't work or rumble activation causes controller/DreamPicoPort to reset
     - Try a different USB cable, ideally a short one to reduce resistances
     - Connect DreamPicoPort to an independently powered USB hub
     - Clean contacts of the Dreamcast controller connector, expansion slots, and connection of jump pack
