@@ -42,7 +42,7 @@ Proceed at your own risk! None of the authors are liable for any damage that may
     - Make sure to check Step 1 again, and verify hardware functionality
     - Ensure DreamPicoPort is connected and desired controllers are plugged in before launching flycast (hot swap of hardware is currently not supported)
     - Make sure only 1 instance of flycast is running
-    - If you are using firmware version 1.2.1 or later and using executable from flycast master:
+    - If you are using firmware version 1.2.1 or later and using executable from flycast master or dev:
         - On Linux, ensure that you have a udev rule setup for the device by executing:
             - `sudo echo 'SUBSYSTEM=="usb", ATTRS{idVendor}=="1209", ATTRS{idProduct}=="2f07", MODE="0666"' > /etc/udev/rules.d/99-dreampicoport.rules`
     - If you are using version of firmware before the 1.2.1 release or using flycast release 2.5:
