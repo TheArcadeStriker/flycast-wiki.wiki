@@ -45,7 +45,9 @@ Proceed at your own risk! None of the authors are liable for any damage that may
     - In flycast settings, ensure the `Dreamcast Devices` under the `Controls` tab match the controllers plugged into the DreamPicoPort
     - If you are using firmware version 1.2.1 or later and using executable from flycast master or dev:
         - On Linux, ensure that you have a udev rule setup for the device by executing:
-            - `echo 'SUBSYSTEM=="usb", ATTRS{idVendor}=="1209", ATTRS{idProduct}=="2f07", MODE="0666"' | sudo tee /etc/udev/rules.d/99-dreampicoport.rules`
+        ```
+        echo 'SUBSYSTEM=="usb", ATTRS{idVendor}=="1209", ATTRS{idProduct}=="2f07", MODE="0666"' | sudo tee /etc/udev/rules.d/99-dreampicoport.rules
+        ```
     - If you are using version of firmware before the 1.2.1 release or using flycast release 2.5:
         - If you are on Linux, add your user to the group that the serial port is linked to: `sudo gpasswd --add ${USER} $(find /dev/ttyACM0 -printf %g)` where `/dev/ttyACM0` is the name of the serial port DreamPicoPort is connected to (see below)
         - While DreamPicoPort is plugged in, check your OS if the USB serial device shows up:
