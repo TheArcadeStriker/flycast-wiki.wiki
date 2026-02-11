@@ -56,14 +56,14 @@ Proceed at your own risk! None of the authors are liable for any damage that may
         - You may also try rebooting Linux if issues persist
 - Issue 2: Stick/Buttons/Triggers are not working
     - In Flycast, open `Settings -> Controls`. Click `Map` next to `DreamPicoPort`
-    - Map the missing Stick/Buttons/Triggers
+    - Click the `Reset...` button to reset all controls to their defaults
 - Issue 3: Rumble doesn't work or rumble activation causes controller/DreamPicoPort to reset
     - Try a different USB cable, ideally a short one to reduce resistances
     - Connect DreamPicoPort to an independently powered USB hub
     - Clean contacts of the Dreamcast controller connector, expansion slots, and connection of jump pack
         - Ideally, contact cleaner should be used, but rubbing alcohol may work as well
         - Ensure all connections are completely dry before reapplying power
-    - Use VBUS instead of VSYS to power the controllers - you may also simply connect VBUS and VSYS together
+    - Use VBUS instead or VSYS on the Raspberry Pi Pico to power the controllers - you may also simply connect VBUS and VSYS together
 
 
 # HowTo (Simplified)
