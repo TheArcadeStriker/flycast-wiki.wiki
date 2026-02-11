@@ -9,6 +9,8 @@
 
 [Original Dreamcast controller board for up to 4 Players](https://youtu.be/cNRGM1di1Js)
 
+[Solder-Free Implementation](https://github.com/OrangeFox86/DreamPicoPort/discussions/209)
+
 ## General Disclaimer
 
 Proceed at your own risk! None of the authors are liable for any damage that may occur due to the use of any provided schematics, firmware, or any other recommendations made within this project (see [LICENSE](https://github.com/OrangeFox86/DreamPicoPort/blob/main/LICENSE.md)). There is risk of damage to any attached hardware (ex: USB port, Dreamcast peripheral, or Dreamcast) if circuitry is improperly handled.
