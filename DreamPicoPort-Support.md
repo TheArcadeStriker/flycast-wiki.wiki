@@ -28,7 +28,7 @@ Proceed at your own risk! None of the authors are liable for any damage that may
     - Your Controller, VMU, and/or Rumble pack may be faulty; verify on original hardware
 
 ### Step 2: Software Setup
-- Download the latest [build of Flycast](https://flyinghead.github.io/flycast-builds/). Make sure your version is at least 2.5
+- Download the latest [build of Flycast](https://flyinghead.github.io/flycast-builds/). Make sure your version is at least 2.6
 - Startup Flycast
 - Plugin the microcontroller with at least one controller connected. VMU LCD should show a QR-Code as well as the Player Identifier (A, B, C, or D). If not, go back to Step 1
 - If you want to use your VMU as a memory card in Flycast, make sure to enable the `Use Physical VMU Memory` checkbox in `Settings -> Controls`
@@ -40,32 +40,19 @@ Proceed at your own risk! None of the authors are liable for any damage that may
 ### Troubleshooting
 - Issue 1: VMU and / or Rumble are not working
     - Make sure to check Step 1 again, and verify hardware functionality
-    - Ensure DreamPicoPort is connected and desired controllers are plugged in before launching flycast (hot swap of hardware is currently not supported)
+    - Ensure DreamPicoPort is connected and desired controllers are plugged in **before** launching flycast (hot swap of hardware is currently not supported)
     - Make sure only 1 instance of flycast is running
     - In flycast settings, ensure the `Dreamcast Devices` under the `Controls` tab match the controllers plugged into the DreamPicoPort
-    - If you are using firmware version 1.2.1 or later and using executable from flycast master or dev:
-        - On Linux, ensure that you have a udev rule setup for the device by executing:
-            ```
-            echo 'SUBSYSTEM=="usb", ATTRS{idVendor}=="1209", ATTRS{idProduct}=="2f07", MODE="0666"' | sudo tee /etc/udev/rules.d/99-dreampicoport.rules
-            sudo udevadm control --reload-rules
-            sudo udevadm trigger
-            ```
-            - You may need to also remove and reinsert the device after running these commands
-            - You may also try rebooting Linux if issues persist
-    - If you are using version of firmware before the 1.2.1 release or using flycast release 2.5:
-        - If you are on Linux, add your user to the group that the serial port is linked to: `sudo gpasswd --add ${USER} $(find /dev/ttyACM0 -printf %g)` where `/dev/ttyACM0` is the name of the serial port DreamPicoPort is connected to (see below)
-        - While DreamPicoPort is plugged in, check your OS if the USB serial device shows up:
-            - Windows: Open `Device Manager -> Ports`. Note down the `COM*` serial device name of `USB Serial Device` (e.g., `COM3`)
-            - MacOS: Open `Terminal` and input `ls /dev/tty.usbmodem*`. Note down the name of the serial device port (e.g., `/dev/tty.usbmodem1123`)
-            - Linux: Open `Terminal` and input `ls /dev/ttyACM*`. Note down the name of the serial device port (e.g., `/dev/ttyACM0`)
-        - If no serial device shows up:
-            - check Step 1 again, and verify hardware functionality
-        - If exactly one serial device shows up, add the following line to Flycast's `emu.cfg` file in the `[input]` section:
-            - `DreamPicoPortSerialDevice = <YourSerialDevicePortName>`
-        - If more than one serial device shows up:
-            - Check which one has the VID `1209` and the PID `2F07`, and use this one in `emu.cfg` (see previous step), or
-            - try and error all devices
-        - Make sure to relaunch Flycast after every modification of `emu.cfg`
+    - Ensure you are using the [latest release of DreamPicoPort](https://github.com/OrangeFox86/DreamPicoPort/releases) (version 1.2.1 or later is required)
+    - Ensure you are using Flycast version 2.6 or later
+    - On Linux, ensure that you have a udev rule setup for the device by executing:
+        ```
+        echo 'SUBSYSTEM=="usb", ATTRS{idVendor}=="1209", ATTRS{idProduct}=="2f07", MODE="0666"' | sudo tee /etc/udev/rules.d/99-dreampicoport.rules
+        sudo udevadm control --reload-rules
+        sudo udevadm trigger
+        ```
+        - You may need to also remove and reinsert the device after running these commands
+        - You may also try rebooting Linux if issues persist
 - Issue 2: Stick/Buttons/Triggers are not working
     - In Flycast, open `Settings -> Controls`. Click `Map` next to `DreamPicoPort`
     - Map the missing Stick/Buttons/Triggers
