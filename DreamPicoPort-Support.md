@@ -56,7 +56,8 @@ Proceed at your own risk! None of the authors are liable for any damage that may
         - You may also try rebooting Linux if issues persist
 - Issue 2: Stick/Buttons/Triggers are not working
     - In Flycast, open `Settings -> Controls`. Click `Map` next to `DreamPicoPort`
-    - Click the `Reset...` button to reset all controls to their defaults
+    - Click the `Reset...` button, and then click `yes` to confirm; this will reset all controls to their defaults
+    - Click `Done` to save the settings
 - Issue 3: Rumble doesn't work or rumble activation causes controller/DreamPicoPort to reset
     - Try a different USB cable, ideally a short one to reduce resistances
     - Connect DreamPicoPort to an independently powered USB hub
