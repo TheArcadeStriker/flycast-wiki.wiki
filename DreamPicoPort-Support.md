@@ -13,9 +13,7 @@
 
 Proceed at your own risk! None of the authors are liable for any damage that may occur due to the use of any provided schematics, firmware, or any other recommendations made within this project (see [LICENSE](https://github.com/OrangeFox86/DreamPicoPort/blob/main/LICENSE.md)). There is risk of damage to any attached hardware (ex: USB port, Dreamcast peripheral, or Dreamcast) if circuitry is improperly handled.
 
-# HowTo (Full)
-- For a simplified description, scroll down to the section [HowTo (Simplified)](https://github.com/TheArcadeStriker/flycast-wiki/wiki/DreamPicoPort-Support#howto-simplified)
-- However, it is advised to continue here
+## HowTo 
 
 ### Step 1: Hardware Setup
 - Wire up a [Raspberry Pi Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/) or [Raspberry Pi Pico 2](https://www.raspberrypi.com/products/raspberry-pi-pico-2/) for [Host Mode](https://github.com/OrangeFox86/DreamPicoPort/wiki/Installation-Guide#for-host-mode)
@@ -64,34 +62,3 @@ Proceed at your own risk! None of the authors are liable for any damage that may
         - Ideally, contact cleaner should be used, but rubbing alcohol may work as well
         - Ensure all connections are completely dry before reapplying power
     - Use VBUS instead or VSYS on the Raspberry Pi Pico to power the controllers - you may also simply connect VBUS and VSYS together
-
-
-# HowTo (Simplified)
-
-### Wire Guide For Dummies
-
-* **For Use With Simple Basic Protection method which is 2 different 100 ohm resistors and where to exactly connect each of the 5 wires from your controller cable**
-* * Pin 1>>> 50 ohm resistor>>Pi pin 14
-* * Pin 2>>>> Pi Pin 39
-* * Pins 3 and 4 >>>>>> Pi Pin 38
-* * Pin 5 >>>> 50 ohm resistor>>>>> Pi Pin 15
-
-**NOTE: DO NOT ALLOW WIRES TO CROSS MULTIPLE PINS. THIS COULD INSTANTLY BURN OUT YOUR PICO. ENSURE THE PINS GET WIRED TO ONLY THE SPECIFIC PINS STATED HERE. TRIPPLE CHECK BEFORE POWERING ON THE PI FOR THE FIRST TIME.**
-
-* **Pin Guide for controller port looking straight in to the plug on the controller, where the 3 contacts are the top row, and the 2 are the bottom**
-
-* * Pin 1 Top Left
-* * Pin 2 Top Middle
-* * Pin 3 Top Right
-* * Pin 4 Bottom Left
-* * Pin 5 Bottom right
-
-### Pi Setup For Dummies
-
-* **[CLICK HERE](https://github.com/OrangeFox86/DreamPicoPort/wiki/Installation-Guide#selecting-the-appropriate-binary)** and ensure you grab the proper release. 1, 2, or 4 players, and pico 1, pico 2, or RP2040-Zero
-
-* Simply copy and move file to the Pi, which should show up in File browser as a removeable drive
-
-* Verify in windows "USB CONTROLLER" page that you not only see the Dreamcast controller, but you verify inputs from the controller on the Properties tab
-
-* You are good to go. In game, press `Start + Right Trigger + Left Trigger` at the same time to open the Flycast menu
