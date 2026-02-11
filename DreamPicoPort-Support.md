@@ -26,6 +26,7 @@ Proceed at your own risk! None of the authors are liable for any damage that may
 - If this doesn't work:
     - Something went wrong in the wiring; you should revisit [Host Mode](https://github.com/OrangeFox86/DreamPicoPort/wiki/Installation-Guide#for-host-mode), [Socket Reference](https://github.com/OrangeFox86/DreamPicoPort/wiki/Installation-Guide#socket-reference) and [Configuration](https://github.com/OrangeFox86/DreamPicoPort/wiki/Installation-Guide#simple-configuration)
     - Your Controller, VMU, and/or Rumble pack may be faulty; verify on original hardware
+- Adjust any desired settings through the [settings page](https://orangefox86.github.io/DreamPicoPort/webusb/)
 
 ### Step 2: Software Setup
 - Download the latest [build of Flycast](https://flyinghead.github.io/flycast-builds/). Make sure your version is at least 2.6
