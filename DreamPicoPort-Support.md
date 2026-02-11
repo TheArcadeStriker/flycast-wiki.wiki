@@ -71,10 +71,10 @@ Proceed at your own risk! None of the authors are liable for any damage that may
 ### Wire Guide For Dummies
 
 * **For Use With Simple Basic Protection method which is 2 different 100 ohm resistors and where to exactly connect each of the 5 wires from your controller cable**
-* * Pin 1>>> 100 ohm resistor>>Pi pin 14
+* * Pin 1>>> 50 ohm resistor>>Pi pin 14
 * * Pin 2>>>> Pi Pin 39
 * * Pins 3 and 4 >>>>>> Pi Pin 38
-* * Pin 5 >>>> 100 ohm resistor>>>>> Pi Pin 15
+* * Pin 5 >>>> 50 ohm resistor>>>>> Pi Pin 15
 
 **NOTE: DO NOT ALLOW WIRES TO CROSS MULTIPLE PINS. THIS COULD INSTANTLY BURN OUT YOUR PICO. ENSURE THE PINS GET WIRED TO ONLY THE SPECIFIC PINS STATED HERE. TRIPPLE CHECK BEFORE POWERING ON THE PI FOR THE FIRST TIME.**
 
