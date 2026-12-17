@@ -1,4 +1,4 @@
-# Welcome to the flycast wiki!
+# Welcome to the Flycast Wiki!
 
 ![](https://github.com/TheArcadeStriker/flycast-wiki/blob/master/images/flycast-wiki%20banner.png)
 Welcome to the Flycast Wiki & Setup Guide, your complete resource for emulating the Sega Dreamcast and classic Sega arcade hardware.
