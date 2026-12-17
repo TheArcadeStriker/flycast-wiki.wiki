@@ -30,6 +30,7 @@ Flycast supports the following:
 * SEGA NAOMI/NAOMI2 games (.zip, .7z)
 * SEGA NAOMI/NAOMI2 GD-ROM games (.zip, .7z with .chd)
 * Sammy Atomiswave games (.zip, .7z)
+* SEGA System SP games (.zip, .7z, .chd)
 * Decrypted NAOMI games (.bin, not recommended)
 
 ## What doesn't flycast run?
