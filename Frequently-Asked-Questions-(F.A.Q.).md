@@ -34,7 +34,7 @@ Flycast supports the following:
 * Decrypted NAOMI games (.bin, not recommended)
 
 ## What doesn't flycast run?
-Doesn't support SEGA Hikaru (yet).
+Doesn't support SEGA Hikaru.
 
 ## Does it have command-line support?
 It can open games through drag-and-dropping over the .exe file, using an batch file or through the command-line. For example, if you have an Marvel VS. Capcom 2 ROM at the root Flycast folder and you have an flycast.exe file, if you type `flycast.exe mvsc2.zip` on the command-line, flycast should open with Marvel VS Capcom 2 booting; as long as you have the NAOMI BIOS installed.
